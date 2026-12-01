@@ -104,6 +104,9 @@ EXENCIONES (Orden 137.2: «nada de exenciones genéricas»). Solo de la lista `c
     en vez de en las salidas («fracción: 90,1 / 100; fuente: notas/fuentes/…»).
     Orden 157: también valen «una de cada cuatro», «una de cada cinco», «una vez de cada cinco», «cuatro de cada diez», «nueve de cada
     diez» y, como razones, «seis veces» y «tres veces y media» (para «más de seis veces más»: `fracción: 151.665 / 22.944`).
+    Orden 255: el numerador puede ser una suma entre paréntesis de cifras que estén, cada una, en las salidas
+    («fracción: (1.019 + 554) / 32.709 = 1/20»); y si el número exento es solo el denominador («casi una de cada veinte»,
+    columna «veinte»), el marcador se lee delante de «una de cada».
   - Orden 177: «redondeo: de 6737» también vale para un número que acaba en ceros (6700, 4800) cuando el párrafo dice que
     está redondeando («redonde…»): el exacto, que sale en las salidas, redondeado a la escala de esos ceros, da el número.
   - Orden 177: «trozo de cifra: de 32.472.340»: el número de la prosa («324», «340», «44») es un trozo de las cifras de un
@@ -362,14 +365,16 @@ MARGEN_POCO = Decimal("0.10")        # «algo más de», «poco más de», «cas
 def fraccion_no_vale(e, frase, valores, raiz="."):
     """Orden 153: por qué una exención de «fracción» no vale ('' si vale). Los dos números del cociente tienen que estar en
     las salidas del capítulo, y el marcador que lleva la fracción delante en la frase tiene que decir la verdad."""
-    m = re.search(r"fracción:\s*(\d[\d.]*(?:,\d+)?)\s*/\s*(\d[\d.]*(?:,\d+)?)(?:\s*=\s*(\d+(?:,\d+)?(?:\s*/\s*\d+)?))?", e[3])
+    num_o_suma = r"(\(\s*\d[\d.]*(?:,\d+)?(?:\s*\+\s*\d[\d.]*(?:,\d+)?)+\s*\)|\d[\d.]*(?:,\d+)?)"     # Orden 255: o una suma
+    m = re.search(r"fracción:\s*" + num_o_suma + r"\s*/\s*(\d[\d.]*(?:,\d+)?)(?:\s*=\s*(\d+(?:,\d+)?(?:\s*/\s*\d+)?))?", e[3])
     if not m:
         return "sin «fracción: 32 / 45» (los dos números del cociente)"
-    num, den = valor_de(m.group(1))[0], valor_de(m.group(2))[0]
+    sumandos = re.findall(r"\d[\d.]*(?:,\d+)?", m.group(1))       # Orden 255: uno solo si el numerador no es una suma
+    num, den = sum(valor_de(s)[0] for s in sumandos), valor_de(m.group(2))[0]
     # Orden 159: un número del cociente puede salir, en vez de en las salidas, en el texto de la fuente citada
     # («fracción: 90,1 / 100; fuente: notas/fuentes/…»; el 100 de «de cada cien» no hace falta buscarlo).
     rutas = fuentes_de(e[3])
-    for escrito, x in ((m.group(1), num), (m.group(2), den)):
+    for escrito, x in [(s, valor_de(s)[0]) for s in sumandos] + [(m.group(2), den)]:      # cada sumando, y el denominador
         if x in valores:
             continue
         if rutas and (x == 100 or numero_en_fuente(raiz, rutas, escrito)):
@@ -391,6 +396,8 @@ def fraccion_no_vale(e, frase, valores, raiz="."):
     f = norm(frase).lower()
     i = f.find(palabras)
     antes = f[:i]
+    if antes.rstrip().endswith("una de cada"):          # Orden 255: «casi una de cada veinte», con la columna «veinte»
+        antes = antes.rstrip()[:-len("una de cada")]
     marca = marca_de(antes)
     poco = any(antes.rstrip().endswith(x) for x in ("algo más de", "poco más de", "casi", "unos", "unas", "alrededor de"))
     margen = MARGEN_POCO if poco else MARGEN_MAS
@@ -503,7 +510,7 @@ def leer_exenciones(raiz):
         if base == "trozo de cifra" and not re.search(r"trozo de cifra:\s*de\s+\d[\d.]*", motivo):
             errores.append(f"exención de trozo de cifra sin «trozo de cifra: de 32.472.340» (el valor entero): {l}")
             continue
-        if base == "fracción" and not re.search(r"fracción:\s*\d[\d.]*(?:,\d+)?\s*/\s*\d", motivo):
+        if base == "fracción" and not re.search(r"fracción:\s*(?:\([\d.,\s+]+\)|\d[\d.]*(?:,\d+)?)\s*/\s*\d", motivo):
             errores.append(f"exención de fracción sin «fracción: 32 / 45» (los dos números del cociente): {l}")
             continue
         if base == "suma a la vista" and not re.search(r"suma a la vista:\s*\d+(?:\s*\+\s*\d+)+", motivo):
@@ -1265,6 +1272,22 @@ def _selftest():
         print(f"                      cuatro malas de la Orden 177: sin rechazar {len(rotas10)} (esperado 0)")
         if rotas10:
             fallos.append(f"invariante: estas de la Orden 177 debían rechazarse: {rotas10}")
+    # Orden 255: el numerador como suma de cifras de las salidas, y el «casi» delante de «una de cada»
+    cap255 = "# Cap\n\nNo son raras, porque casi una de cada veinte veces que aparece lleva tilde.\n"
+    with tempfile.TemporaryDirectory() as d12:
+        raiz12, sal12 = _libro_de_mentira(d12, cap255, "32.709 veces: 1.019 con una y 554 con otra\n")
+        ruta12 = raiz12 / "notas" / "reforma-nov" / FICHERO_EXENTAS
+        buena255 = "- cap01 | veinte | casi una de cada veinte veces | fracción: (1.019 + 554) / 32.709 = 1/20\n"
+        ruta12.write_text("# x\n\n" + buena255, encoding="utf-8")
+        _, e12 = correr(raiz12, sal12, [1], estricto=True)
+        ruta12.write_text("# x\n\n" + buena255.replace("/ 32.709", "/ 32.708"), encoding="utf-8")
+        _, e13 = correr(raiz12, sal12, [1], estricto=True)
+        print(f"                      una suma que está en las salidas: fallos {len(e12)} (esperado 0); un denominador que no "
+              f"está: rechazado {any('no está en las salidas' in x for x in e13)} (esperado True)")
+        if e12:
+            fallos.append(f"invariante: la fracción con suma de la Orden 255 debía valer; salió {e12}")
+        if not any("no está en las salidas" in x for x in e13):
+            fallos.append(f"invariante: un denominador que no está en las salidas debía rechazarse; salió {e13}")
     print()
     if fallos:
         for f in fallos:

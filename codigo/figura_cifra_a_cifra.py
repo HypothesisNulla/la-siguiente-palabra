@@ -3,7 +3,7 @@
 Capítulo 14 — qué cifras salen bien cuando la máquina multiplica sin calculadora.
 
 Figura de medición. Una fila por cada una de las 40 respuestas del modelo de 32.000 millones sin
-herramienta (20 con la pregunta libre y 20 con restricción), un cuadro por cifra, alineadas por
+herramienta (20 con la pregunta libre y 20 con coletilla), un cuadro por cifra, alineadas por
 la derecha como en una cuenta escrita. Gris: la cifra es la misma que en el producto exacto, en
 el mismo sitio. Blanco: es otra. Las respuestas de siete cifras dejan vacía la primera columna.
 
@@ -28,7 +28,7 @@ ALTO = 5.1                      # pulgadas (sin el hueco del pie, Orden 7; era 5
 COLUMNAS = 8                # cifras del producto más largo
 ANCHO_CASILLA = 4.5         # en unidades del lienzo (100 de ancho)
 ALTO_FILA = 2.0
-HUECO_BLOQUES = 2.6         # entre las 20 con restricción y las 20 libres
+HUECO_BLOQUES = 2.6         # entre las 20 con coletilla y las 20 libres
 X0 = 30.0                   # borde izquierdo de la rejilla
 SEMILLA = 20261010          # para el test nulo
 
@@ -44,7 +44,8 @@ from matplotlib.patches import Rectangle
 from infografia import COLOR, GRIS, Lienzo
 from ordenes_a_la_vista import GRANDE, SIN, leer
 
-BLOQUES = [("con restricción", SIN[0]), ("libre", SIN[1])]
+# El primer texto de cada par es el que se dibuja; «con restricción, sin» sigue siendo la clave de los datos (SIN).
+BLOQUES = [("con coletilla", SIN[0]), ("libre", SIN[1])]
 
 
 def filas(fs):

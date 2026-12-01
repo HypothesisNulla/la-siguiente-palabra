@@ -15,7 +15,7 @@ La frase del «alto», en los trozos en que la parte el modelo
 |--:|:--|
 | 17 | `El\|v\|aso\|no\|cab\|ía\|en\|el\|c\|aj\|ón\|porque\|era\|demasi\|ado\|alto\|.` |
 
-“|” separa dos trozos. El que pregunta es el último, el punto.
+La barra separa dos trozos. El que pregunta es el último, el punto.
 :::
 
 --- 1. LO QUE PONE «El» EN LA MEZCLA ---

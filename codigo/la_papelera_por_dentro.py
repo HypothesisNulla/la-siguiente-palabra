@@ -180,7 +180,7 @@ def main():
         "La frase del «alto», en los trozos en que la parte el modelo",
         ["trozos", "la frase, trozo a trozo"],
         [[str(len(piezas)), unidos([p.strip() or "_" for p in piezas])]], "di",
-        ["“|” separa dos trozos. El que pregunta es el último, el punto."]) + [""]
+        ["La barra separa dos trozos. El que pregunta es el último, el punto."]) + [""]
 
     L += ["--- 1. LO QUE PONE «El» EN LA MEZCLA ---", ""]
     # Orden 159 (12 nov 2026): el texto del A8 trae solo las filas del «alto»; «bajo» y «caro» van en una

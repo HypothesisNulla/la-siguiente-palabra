@@ -79,7 +79,7 @@ Qué cifras salen bien sin calculadora, de izquierda a derecha (32.000M)
 | séptima | 21 |
 | octava | 34 |
 
-Las 34 respuestas sin calculadora cuyo producto exacto tiene ocho cifras, con la pregunta libre y con restricción. Bien: la misma cifra que el producto exacto, en el mismo sitio.
+Las 34 respuestas sin calculadora cuyo producto exacto tiene ocho cifras, con la pregunta libre y con coletilla. Bien: la misma cifra que el producto exacto, en el mismo sitio.
 
 En las 40 respuestas sin calculadora, contando también las de siete cifras: tienen las cifras que deben, 40 de 40; la primera cifra bien, 40; la segunda, 40; la última, 40.
 :::

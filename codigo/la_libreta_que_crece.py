@@ -267,7 +267,7 @@ def main():
     # mismos título y rótulos, solo letras.
     E += [""] + tabla_editorial(
         "Las hojas de la libreta de letras, según el selector",
-        ["selector", "hojas posibles", "hojas con algo en el Quijote"],
+        ["selector", "hojas posibles", "hojas con algo en el *Quijote*"],
         [[nombre_selector(o, "letra"), miles(datos[("letras", o)][0]), miles(datos[("letras", o)][1])]
          for o in SELECTORES_LETRAS], "idd")
 

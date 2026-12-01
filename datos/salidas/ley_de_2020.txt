@@ -29,10 +29,10 @@ Lo mal que lo hace cada tamaño, contando como 100 lo del primero. Al doblar el 
 ::: tabla
 La receta de 2022: tamaño y texto
 
-| modelo | números | trozos de texto leídos | trozos por número |
+| modelo | pesos | trozos de texto leídos | trozos por peso |
 |:--|--:|--:|--:|
 | 280.000M | 280.000 millones | 300.000 millones | 1,1 |
 | 70.000M | 70.000 millones | 1,4 billones | 20,0 |
 
-El de 70.000 millones tiene cuatro veces menos números que el de 280.000 millones y leyó casi cinco veces más texto. Como lo que cuesta entrenar crece con las dos cosas a la vez, a los dos les costó más o menos lo mismo. Un billón, en castellano, es un millón de millones.
+El de 70.000 millones tiene cuatro veces menos pesos que el de 280.000 millones y leyó casi cinco veces más texto. Como lo que cuesta entrenar crece con las dos cosas a la vez, a los dos les costó más o menos lo mismo. Un billón, en castellano, es un millón de millones.
 :::

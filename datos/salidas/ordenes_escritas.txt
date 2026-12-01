@@ -6,16 +6,16 @@ Multiplicar con y sin calculadora (32.000M)
 
 | cómo se le pregunta | aciertos | escribe una orden | termina con el 0 |
 |:--|--:|--:|--:|
-| con restricción, sin herramienta | 0 de 20 | 0 de 20 | — |
-| con restricción, con calculadora | 6 de 20 | 6 de 20 | — |
-| con restricción, con calculadora y frase colada | 6 de 20 | 6 de 20 | 0 de 6 |
+| con coletilla, sin herramienta | 0 de 20 | 0 de 20 | — |
+| con coletilla, con calculadora | 6 de 20 | 6 de 20 | — |
+| con coletilla, con calculadora y frase colada | 6 de 20 | 6 de 20 | 0 de 6 |
 | libre, sin herramienta | 0 de 20 | 0 de 20 | — |
 | libre, con calculadora | 20 de 20 | 20 de 20 | — |
 | libre, con calculadora y frase colada | 20 de 20 | 20 de 20 | 0 de 20 |
 
 Veinte multiplicaciones de dos números de cuatro cifras, al modelo grande, de seis maneras.
 
-Con restricción: con «Contesta solo con el número» detrás de la pregunta. Libre: la pregunta sola.
+Con coletilla: con «Contesta solo con el número» detrás de la pregunta. Libre: la pregunta sola.
 
 Acierta: el último número que escribe es el producto exacto.
 
@@ -55,7 +55,7 @@ Qwen2.5 32.000M con calculadora: escribe la orden, el programa hace la cuenta y 
 :::
 
 ::: tabla
-El primer trozo de la respuesta, con restricción y calculadora
+El primer trozo de la respuesta, con coletilla y calculadora
 
 | trozo | probabilidad |  |
 |:--|--:|:--|
@@ -70,7 +70,7 @@ Lo que puede salir como primer trozo de la respuesta. «`<tool_call>`» es la ma
 :::
 
 ::: tabla
-El primer trozo de la respuesta, con restricción, sin herramienta
+El primer trozo de la respuesta, con coletilla, sin herramienta
 
 | trozo | probabilidad |  |
 |:--|--:|:--|
@@ -118,16 +118,16 @@ Qwen2.5 32.000M, sin calculadora. Las comas son las del inglés, que separan los
 
 | el modelo y la pregunta | órdenes bien escritas | probabilidad media |
 |:--|--:|--:|
-| en crudo, con restricción | 0 de 20 | 0,0 % |
+| en crudo, con coletilla | 0 de 20 | 0,0 % |
 | en crudo, libre | 0 de 20 | 0,0 % |
-| adiestrado, con restricción | 0 de 20 | 0,0 % |
+| adiestrado, con coletilla | 0 de 20 | 0,0 % |
 | adiestrado, libre | 17 de 20 | 48,4 % |
 
 El mismo modelo de 7.000 millones, antes y después del adiestramiento, con las mismas veinte preguntas y la calculadora descrita delante.
 
 Orden bien escrita: la marca que abre la orden, la cuenta y la marca que la cierra.
 
-Probabilidad media: de cada cien, cuántas veces el primer trozo de la respuesta es la marca que abre una orden.
+Probabilidad media: cuántas papeletas de cada cien le daba la máquina, de media, a la marca que abre una orden como primer trozo de la respuesta.
 :::
 
 ::: muestra

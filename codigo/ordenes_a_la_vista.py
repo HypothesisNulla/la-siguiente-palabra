@@ -228,7 +228,7 @@ def main():
         [[o, str(k)] for o, k in zip(ORDINALES, r["por_posicion"])],
         "id",
         [f"Las {r['n_ocho']} respuestas sin calculadora cuyo producto exacto tiene ocho cifras, "
-         "con la pregunta libre y con restricción. Bien: la misma cifra que el producto exacto, "
+         "con la pregunta libre y con coletilla. Bien: la misma cifra que el producto exacto, "
          "en el mismo sitio.",
          f"En las {r['n']} respuestas sin calculadora, contando también las de siete cifras: "
          f"tienen las cifras que deben, {r['largo']} de {r['n']}; la primera cifra bien, "

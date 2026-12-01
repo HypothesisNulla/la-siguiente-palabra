@@ -246,8 +246,8 @@ def bloque_primera_estacion(usados, cuentas):
                       barra(tabla / total)])
     return ["--- 5. LAS LISTAS DE LA SEGUNDA ESTACIÓN ---", ""] + tabla_editorial(
         "Las listas de la segunda estación",
-        ["tamaño", "números en total", "en las listas", "parte", ""], filas, "ddddi",
-        ["Cuántos de los números de cada máquina están en las listas de los trozos, las que "
+        ["tamaño", "pesos en total", "en las listas", "parte", ""], filas, "ddddi",
+        ["Cuántos de los pesos de cada máquina están en las listas de los trozos, las que "
          "consulta al entrar el texto, y qué parte son del total."])
 
 

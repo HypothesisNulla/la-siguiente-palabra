@@ -8,7 +8,7 @@
 SELFTEST: las tres pruebas pasan.
 
 ########## capítulo 1: lo que crece la libreta ##########
-fecha: 2026-11-12 20:44 UTC
+fecha: 2026-12-01 10:41 UTC
 máquina: Darwin arm64. La medición no
 depende de la máquina: cuenta letras y palabras de un fichero
 corpus: datos/entrada/quijote.txt,
@@ -41,7 +41,7 @@ Se multiplica por: lo que crece el número de hojas posibles al añadir una letr
 ::: tabla
 Las hojas de la libreta de letras, según el selector
 
-| selector | hojas posibles | hojas con algo en el Quijote |
+| selector | hojas posibles | hojas con algo en el *Quijote* |
 |:--|--:|--:|
 | 1 letra | 42 | 41 |
 | 2 letras | 1.764 | 808 |

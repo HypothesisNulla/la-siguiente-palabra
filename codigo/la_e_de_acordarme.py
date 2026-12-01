@@ -414,7 +414,7 @@ def informe(texto, prueba, p, med):
         ["puesto", "letra", "de cada cien"],
         [[str(pu), f"«{letra(M.LETRAS[kk])}»", f"{coma(100 * r['apuesta'][kk])} %"]
          for pu, kk in enumerate(orden[:APUESTAS], 1)], "cid",
-        [f"En el Quijote viene «{letra(viene)}», que está en el puesto {pv} con "
+        [f"En el *Quijote* viene «{letra(viene)}», que está en el puesto {pv} con "
          f"{coma(100 * r['apuesta'][kv])} %."]) + [""]
 
     # 11. sumas de muchos números que van y vienen

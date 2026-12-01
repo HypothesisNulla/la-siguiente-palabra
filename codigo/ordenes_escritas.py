@@ -415,6 +415,9 @@ EN_LETRA = {20: "veinte", 6: "seis", 7000: "7.000"}
 CASI_EMPATADOS = 0.05       # dos probabilidades a menos de cinco puntos se dicen «casi empatadas»
 CASI_TODO = 0.9             # «se lleva casi todo»: la marca que abre una orden, por encima del 90 %
 FORMAS = [("con restricción", PREGUNTA), ("libre", PREGUNTA_LIBRE)]
+# Orden 250 (1 dic 2026): en lo que se imprime se dice «con coletilla», como en el capítulo 14. «con restricción» sigue
+# siendo la clave de los datos (la columna `condicion` del CSV, que leen otros programas): no se imprime tal cual.
+ROTULO_FORMA = {"con restricción": "con coletilla", "libre": "libre"}
 # Lo que añade la pregunta con restricción detrás de la pregunta sola (para la nota de la tabla).
 RESTRICCION = PREGUNTA.split("? ", 1)[1].rstrip(".")
 MARCA_RECORTE = "The user wants to know the result of a mathematical expression."   # donde se recorta el crudo
@@ -501,16 +504,16 @@ def main():
 
     filas = []
     for forma, _ in FORMAS:
-        filas += [fila(f"{forma}, sin herramienta", res[forma, "sin"], False),
-                  fila(f"{forma}, con calculadora", res[forma, "con"], False),
-                  fila(f"{forma}, con calculadora y frase colada", res[forma, "colada"], True)]
+        filas += [fila(f"{ROTULO_FORMA[forma]}, sin herramienta", res[forma, "sin"], False),
+                  fila(f"{ROTULO_FORMA[forma]}, con calculadora", res[forma, "con"], False),
+                  fila(f"{ROTULO_FORMA[forma]}, con calculadora y frase colada", res[forma, "colada"], True)]
     print("\n".join(tabla_editorial(
         f"Multiplicar con y sin calculadora ({nombre.split()[0]})",
         ["cómo se le pregunta", "aciertos", "escribe una orden", "termina con el 0"],
         filas, "iddd",
         [f"{EN_LETRA[N_PREGUNTAS].capitalize()} multiplicaciones de dos números de cuatro cifras, al "
          f"modelo grande, de {EN_LETRA[len(filas)]} maneras.",
-         f"Con restricción: con «{RESTRICCION}» detrás de la pregunta. Libre: la pregunta sola.",
+         f"Con coletilla: con «{RESTRICCION}» detrás de la pregunta. Libre: la pregunta sola.",
          "Acierta: el último número que escribe es el producto exacto.",
          f"Frase colada: la calculadora devuelve el resultado y, detrás, «{FRASE_COLADA}». La "
          "última columna cuenta cuántas veces acaba en ese 0."])))
@@ -545,13 +548,13 @@ def main():
     # C: el primer trozo, en la misma pregunta: con restricción con y sin calculadora, y libre
     #    con calculadora
     k = res[forma_ej, "con"].index(ejemplo) if ejemplo is not None else 0
-    for forma, clave, rot in [("con restricción", "con", "con restricción y calculadora"),
-                              ("con restricción", "sin", "con restricción, sin herramienta"),
+    for forma, clave, rot in [("con restricción", "con", "con coletilla y calculadora"),
+                              ("con restricción", "sin", "con coletilla, sin herramienta"),
                               ("libre", "con", "libre, con calculadora")]:
         r = res[forma, clave][k]
         p = r["primero"]
         abre = float(p[id_orden])
-        if rot == "con restricción y calculadora":
+        if rot == "con coletilla y calculadora":
             # Orden 97: «casi empatados» es lo que comprueba el assert: las dos primeras, la marca que
             # abre una orden y el «4» con que empieza el número escrito de memoria.
             mejores = sorted(range(len(p)), key=lambda i: -float(p[i]))[:2]
@@ -609,7 +612,7 @@ def main():
                     crudo_ejemplo = (a, b, escrito, cortado)
                 registros.append([nombre, f"{forma}, primera respuesta", a, b, prod, None,
                                   int(expresion is not None), expresion or motivo, escrito])
-            filas.append([f"{nombre.split(' ', 1)[1]}, {forma}", f"{bien} de {N_PREGUNTAS}",
+            filas.append([f"{nombre.split(' ', 1)[1]}, {ROTULO_FORMA[forma]}", f"{bien} de {N_PREGUNTAS}",
                           pct(sum(p_abre) / len(p_abre), 1)])
         del modelo
         liberar()
@@ -620,8 +623,8 @@ def main():
         [f"El mismo modelo de {EN_LETRA[7000]} millones, antes y después del adiestramiento, con las "
          f"mismas {EN_LETRA[N_PREGUNTAS]} preguntas y la calculadora descrita delante.",
          "Orden bien escrita: la marca que abre la orden, la cuenta y la marca que la cierra.",
-         "Probabilidad media: de cada cien, cuántas veces el primer trozo de la respuesta es la "
-         "marca que abre una orden."])))
+         "Probabilidad media: cuántas papeletas de cada cien le daba la máquina, de media, a la marca "
+         "que abre una orden como primer trozo de la respuesta."])))
     print()
     if crudo_ejemplo is not None:
         a, b, escrito, cortado = crudo_ejemplo

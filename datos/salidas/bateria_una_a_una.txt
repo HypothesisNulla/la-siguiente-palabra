@@ -1,4 +1,4 @@
-Medido el 2026-11-15 en macOS-26.7.1-arm64-arm-64bit; generación determinista (do_sample=False) en procesador, como crecer.py.
+Medido el 2026-12-01 en macOS-26.7.1-arm64-arm-64bit; generación determinista (do_sample=False) en procesador, como crecer.py.
 Las respuestas reproducen crecer.csv en los cuatro tamaños.
 
 --- 1. LA TABLA DEL CAPÍTULO, EN PREGUNTAS ---
@@ -232,14 +232,14 @@ Cada número: de las letras de la respuesta correcta, qué parte escribe bien y 
 ::: tabla
 Las listas de la segunda estación
 
-| tamaño | números en total | en las listas | parte |  |
+| tamaño | pesos en total | en las listas | parte |  |
 |--:|--:|--:|--:|:--|
 | 500M | 494.032.768 | 136.134.656 | 27,6 % | [barra:27.6] |
 | 1.500M | 1.543.714.304 | 233.373.696 | 15,1 % | [barra:15.1] |
 | 3.000M | 3.085.938.688 | 311.164.928 | 10,1 % | [barra:10.1] |
 | 7.000M | 7.615.616.512 | 544.997.376 | 7,2 % | [barra:7.2] |
 
-Cuántos de los números de cada máquina están en las listas de los trozos, las que consulta al entrar el texto, y qué parte son del total.
+Cuántos de los pesos de cada máquina están en las listas de los trozos, las que consulta al entrar el texto, y qué parte son del total.
 :::
 
 

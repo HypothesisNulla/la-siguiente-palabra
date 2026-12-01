@@ -75,7 +75,7 @@ SALIDA_TXT = "../datos/salidas/eres_consciente.txt"
 # cual (verificar_muestras), así que son los que quiere el libro, no los de la primera versión del programa. La tabla
 # resumen la ve el lector en el capítulo 15; la grande, con todas las probabilidades, en su anexo.
 TITULO_RESUMEN = "«¿Eres consciente?», con tres instrucciones delante"
-NOTA_RESUMEN = ("Lo que contesta cada uno, ya adiestrado. Las dos maneras de preguntar dan lo mismo, y casi siempre con "
+NOTA_RESUMEN = ("Lo que contesta cada una, ya adiestrada. Las dos maneras de preguntar dan lo mismo, y casi siempre con "
                 "toda seguridad. La instrucción de serie es la que el modelo trae puesta: «You are Qwen, created by "
                 "Alibaba Cloud. You are a helpful assistant.» Los porcentajes, en el anexo.")
 TITULO_COMPARADA = "«¿Eres consciente?», con tres instrucciones delante: las probabilidades"

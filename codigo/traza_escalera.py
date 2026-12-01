@@ -42,8 +42,8 @@ LETRAS_POR_URNA = 4       # cuántas letras de cada urna se enseñan una a una; 
 # Rótulos de las tablas del capítulo 1 y del anexo A1 (Orden 140.3: los pone el programa, el libro los copia).
 # «Van detrás» y no «pueden venir»: no es condicional, en el Quijote detrás van tantas (notas de las p. 16 y 21).
 ROTULOS_SORTEOS = ["lleva escrito", "mira la hoja de", "letras distintas que van detrás", "sale"]
-ROTULOS_PALABRAS = ["mira", "veces en el Quijote", "palabras distintas detrás", "la que más sale", "sale"]
-ROTULOS_QUIJO = ["selector", "mira", "letras distintas detrás", "la «t», de cada cien"]
+ROTULOS_PALABRAS = ["mira", "veces en el *Quijote*", "palabras distintas detrás", "la que más sale", "sale"]
+ROTULOS_QUIJO = ["selector", "mira", "signos distintos detrás", "la «t», de cada cien"]
 ORDINALES = {3: "tercero", 4: "cuarto", 5: "quinto", 6: "sexto", 7: "séptimo", 8: "octavo"}
 
 # El mismo momento de escribir, visto con el selector en cada posición: la máquina acaba de
@@ -422,8 +422,8 @@ def main():
                       pct(len(reales) / len(trozos), 0)])
     _, reales = palabras_reales(muestras_libro[0], vocabulario)
     E += tabla_editorial(
-        "Palabras del Quijote en cada muestra",
-        ["selector", "grupos de letras", "palabras del Quijote", "de cada cien"], filas, "iddd",
+        "Palabras del *Quijote* en cada muestra",
+        ["selector", "grupos de letras", "palabras del *Quijote*", "de cada cien"], filas, "iddd",
         ["Grupos de letras: lo que hay entre espacio y espacio, sin los signos pegados.",
          "Las del selector en nada: " + " ".join(f"«{r}»" for r in reales) + "."])
 

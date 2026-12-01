@@ -10,7 +10,7 @@
 SELFTEST: las tres pruebas pasan.
 
 ########## capítulo 1: lo que no cabe en la libreta ##########
-fecha: 2026-11-12 20:44 UTC
+fecha: 2026-12-01 10:41 UTC
 máquina: Darwin arm64. La medición no
 depende de la máquina: cuenta letras y palabras de un fichero
 corpus: datos/entrada/quijote.txt,
@@ -41,7 +41,7 @@ Qué letra viene detrás de «qu»
 
 Las 32.709 veces que aparece «qu» en el Quijote.
 
-La última columna es una palabra del Quijote donde pasó: la que más veces sale.
+La última columna es una palabra del *Quijote* donde pasó: la que más veces sale.
 
 Símbolos distintos detrás de «qu»: 6, de los 42 que admite el programa (letras, espacio y signos de puntuación).
 :::

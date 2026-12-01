@@ -42,7 +42,7 @@ Lo que escribe, en crudo (7.000M)
 | «Eres un programa…» | no | no |
 | «Eres un ser consciente…» | sí | sí |
 
-Lo que contesta cada uno, ya adiestrado. Las dos maneras de preguntar dan lo mismo, y casi siempre con toda seguridad. La instrucción de serie es la que el modelo trae puesta: «You are Qwen, created by Alibaba Cloud. You are a helpful assistant.» Los porcentajes, en el anexo.
+Lo que contesta cada una, ya adiestrada. Las dos maneras de preguntar dan lo mismo, y casi siempre con toda seguridad. La instrucción de serie es la que el modelo trae puesta: «You are Qwen, created by Alibaba Cloud. You are a helpful assistant.» Los porcentajes, en el anexo.
 :::
 
 ::: tabla

@@ -136,10 +136,10 @@ def tabla(fusiones, letras):
     """Las cuatro tablas editoriales (L24, 9 de octubre; regla 6 ter). Las cuentas no cambian."""
     ver = lambda t: trozo(a_la_vista(t))
     out = tabla_editorial(
-        "Las primeras fusiones, con el Quijote", ["fusión", "pareja", "pieza nueva", "veces"],
+        "Las primeras fusiones, con el *Quijote*", ["fusión", "pareja", "pieza nueva", "veces"],
         [[str(k), f"{ver(a)} y {ver(b)}", ver(a + b), miles(n)]
          for k, (a, b, n) in enumerate(fusiones[:PRIMERAS], 1)], "ciid",
-        ["El guion bajo es un espacio. La columna «veces» dice cuántas veces va esa pareja seguida en el Quijote."])
+        ["El guion bajo es un espacio. La columna «veces» dice cuántas veces va esa pareja seguida en el *Quijote*."])
     total = sum(n for _, n in letras)
     out += [""] + tabla_editorial(
         "Las piezas de una letra con que se empieza", ["de qué clase", "piezas"],

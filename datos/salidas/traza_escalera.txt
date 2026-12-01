@@ -10,7 +10,7 @@
 SELFTEST: las tres pruebas pasan.
 
 ########## capítulo 1: la escalera, paso a paso ##########
-fecha: 2026-11-08 20:51 UTC
+fecha: 2026-12-01 10:40 UTC
 máquina: Darwin arm64. La medición no
 depende de la máquina: repite los sorteos de ngrama.py con su
 semilla (20260914) y sale lo mismo en cualquier ordenador
@@ -69,7 +69,7 @@ Cada fila es un sorteo. La última fila es lo que queda escrito después del sex
 ::: tabla
 Los 4 primeros sorteos de la máquina de palabras, con el selector en 2
 
-| mira | veces en el Quijote | palabras distintas detrás | la que más sale | sale |
+| mira | veces en el *Quijote* | palabras distintas detrás | la que más sale | sale |
 |:--|--:|--:|:--|:--|
 | «sitio escogió» | 1 | 1 | «el», 100 % | «el» |
 | «escogió el» | 3 | 3 | 3 empatadas, 33 % | «caballero» |
@@ -86,7 +86,7 @@ Escrito al final: «sitio escogió el caballero de la».
 ::: tabla
 La letra que va detrás de «quijo», según el selector
 
-| selector | mira | letras distintas detrás | la «t», de cada cien |
+| selector | mira | signos distintos detrás | la «t», de cada cien |
 |:--|:--|--:|--:|
 | nada | nada | 41 | 3,0 |
 | 1 letra | «o» | 34 | 3,2 |
@@ -114,9 +114,9 @@ De media en todos los sorteos: cuántas letras distintas van detrás en la hoja 
 5. PALABRAS DEL QUIJOTE EN CADA MUESTRA
 
 ::: tabla
-Palabras del Quijote en cada muestra
+Palabras del *Quijote* en cada muestra
 
-| selector | grupos de letras | palabras del Quijote | de cada cien |
+| selector | grupos de letras | palabras del *Quijote* | de cada cien |
 |:--|--:|--:|--:|
 | nada | 32 | 5 | 16 % |
 | 1 letra | 40 | 12 | 30 % |

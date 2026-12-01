@@ -93,10 +93,10 @@ def bloque_2022():
     print("--- 2. LA RECETA DE 2022: TAMAÑO Y TEXTO ---\n")
     return tabla_editorial(
         "La receta de 2022: tamaño y texto",
-        ["modelo", "números", "trozos de texto leídos", "trozos por número"], filas, "iddd",
+        ["modelo", "pesos", "trozos de texto leídos", "trozos por peso"], filas, "iddd",
         [# Orden 97: nota para el lector. La nota dice «cuatro veces menos», «casi cinco veces más» y que
          # a los dos les costó más o menos lo mismo; las tres cosas se comprueban aquí con los números.
-         f"El de {en_palabras(nc)} tiene {EN_LETRA[round(ng / nc)]} veces menos números que el de "
+         f"El de {en_palabras(nc)} tiene {EN_LETRA[round(ng / nc)]} veces menos pesos que el de "
          f"{en_palabras(ng)} y leyó casi {EN_LETRA[round(tc / tg)]} veces más texto. Como lo que "
          "cuesta entrenar crece con las dos cosas a la vez, a los dos les costó más o menos lo "
          "mismo. Un billón, en castellano, es un millón de millones."])

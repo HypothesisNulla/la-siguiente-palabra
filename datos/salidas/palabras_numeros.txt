@@ -1,6 +1,6 @@
 
 ::: tabla
-Las cinco vecinas más próximas, con un libro (el Quijote)
+Las cinco vecinas más próximas, con un libro (el *Quijote*)
 
 | palabra | sus 5 vecinas más próximas, de la más parecida a la menos |
 |:--|:--|
@@ -19,7 +19,7 @@ Una palabra que sale menos de 10 veces en el texto no tiene lista de números pr
 :::
 
 ::: tabla
-Aritmética con palabras, con un libro (el Quijote)
+Aritmética con palabras, con un libro (el *Quijote*)
 
 | la cuenta | la buscada | ¿sale entre las 5 primeras? | las 3 primeras |
 |:--|:--|:-:|:--|

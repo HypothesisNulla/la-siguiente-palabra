@@ -201,7 +201,7 @@ def main():
         sys.exit(selftest())
 
     # L24 (9 de octubre): tablas editoriales (regla 6 ter). Las cuentas no cambian.
-    for etiqueta, origen, aprendio in (("con un libro (el Quijote)", CORPUS_LIBRO,
+    for etiqueta, origen, aprendio in (("con un libro (el *Quijote*)", CORPUS_LIBRO,
                                         "el Quijote entero"),
                                        ("con una biblioteca (300 libros)", CORPUS_BIBLIOTECA,
                                         "los trescientos libros")):

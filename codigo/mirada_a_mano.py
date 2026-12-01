@@ -712,7 +712,7 @@ def main():
         "El ajuste de escala, con él y sin él",
         ["empiezan", "ajuste"] + [f"acierta, tras los pasos: {miles(s)}" for s in MOMENTOS_ESCALA]
         + ["reparte entre"], filas, "ic" + "d" * len(MOMENTOS_ESCALA) + "d",
-        [f"La máquina del Quijote con {ANCHO_ESCALA} números por letra. «Empiezan» dice de qué tamaño "
+        [f"La máquina del *Quijote* con {ANCHO_ESCALA} números por letra. «Empiezan» dice de qué tamaño "
          "son al azar las listas de las letras antes de aprender: de tamaño 1, de cada cien números "
          f"{coma(100 * dentro['de tamaño 1'], 0)} caen entre menos 1 y 1; pequeños, entre menos 0,02 "
          "y 0,02. «Reparte entre» es antes de aprender nada."]) + [""] + tabla_editorial(
