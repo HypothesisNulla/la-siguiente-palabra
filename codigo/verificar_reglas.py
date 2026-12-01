@@ -285,9 +285,10 @@ lineas = open(path, encoding='utf-8').read().split('\n')
 # y durante unas horas la exención se aplicó al capítulo equivocado (medido: 18 incidencias en
 # el mapa y ninguna en el nuevo 14, que es justo al revés de lo que había que vigilar).
 # Orden 208: «Fuentes» (97-fuentes.md) se trata como el mapa: es una lista de títulos de artículos, que llevan las palabras de la jerga.
-ES_EL_MAPA = 'mapa-de-los-sotanos' in path or '97-fuentes' in path
+# Orden 257: igual el glosario «Los nombres de verdad», que son las tablas de nombres técnicos sacadas del mapa (Orden 251).
+ES_EL_MAPA = any(n in path for n in ('mapa-de-los-sotanos', '97-fuentes', 'glosario-nombres-de-verdad'))
 if ES_EL_MAPA:
-    print("NOTA: es el mapa de los sótanos; se permite la jerga y NO se permite nada más.")
+    print("NOTA: es el mapa de los sótanos (o su glosario, o «Fuentes»); se permite la jerga y NO se permite nada más.")
 
 fallos = revisar(lineas, ES_EL_MAPA, puentes_de(path), nombres_de(path), titulos_de(path),
                  JERGA_ADMITIDA.get(os.path.basename(path), ()))

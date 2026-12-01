@@ -43,7 +43,8 @@ PROHIBIDAS_CON_PUENTE = ("token", "parametro")   # las de la regla 1 que un puen
 # («Context Rot: How Increasing Input Tokens Impacts LLM Performance», de Chroma). Es la misma excepción de verificar_reglas.py
 # (TITULOS_EN_INGLES): solo ese título entero y solo en su fichero; el resto de la línea se vigila igual.
 TITULOS_EN_INGLES = {"Context Rot: How Increasing Input Tokens Impacts LLM Performance": ("anexo-a13-donde-se-rompe.md", "97-fuentes.md")}   # (Orden 208: «Fuentes» también lo cita)
-EL_MAPA = "mapa-de-los-sotanos"                  # el capítulo de los nombres técnicos: ahí valen todas
+# El capítulo de los nombres técnicos y su glosario (Orden 257: las tablas salieron del mapa a «Los nombres de verdad»): ahí valen todas
+EL_MAPA = ("mapa-de-los-sotanos", "glosario-nombres-de-verdad")
 
 # ==========================================================
 
@@ -217,7 +218,7 @@ def revisar_puentes(raiz):
         filas.append((f"puente «{p['palabra']}»", f"{f}:{n}", f"{antes[0]}:{antes[1]}" if antes else f"{f}:{n}"))
     # (a) «token» y «parámetro», solo en su puente (o en tablas, muestras, bibliografía y el mapa)
     for f, n, t, aparte in lineas:
-        if aparte or EL_MAPA in f:
+        if aparte or any(m in f for m in EL_MAPA):
             continue
         for prohibida in PROHIBIDAS_CON_PUENTE:
             if prohibida in norm(sin_titulos(f, t)) \
