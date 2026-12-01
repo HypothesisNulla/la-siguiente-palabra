@@ -1,11 +1,10 @@
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Medido el 2026-09-20 en macOS-26.6.2-arm64-arm-64bit; generación determinista (do_sample=False).
+Medido el 2026-12-01 en macOS-26.7.1-arm64-arm-64bit; generación determinista (do_sample=False).
 
 ==========================================================================
 TAMAÑO 500M
 ==========================================================================
-Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 22766.54it/s]
-Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 22629.31it/s]
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 20389.71it/s]
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 27690.22it/s]
 
 --- 1. «La capital de Francia es» -> ¿qué viene después? ---
   en crudo:
@@ -48,8 +47,8 @@ TAMAÑO 500M
   traducir del inglés               0 %         0 %             0 %
   datos del mundo                   0 %         0 %             0 %
   seguir un patrón inventado        0 %         0 %             0 %
-  razonar sobre una frase          20 %        40 %            20 %
-  media                            13 %        23 %             7 %
+  razonar sobre una frase          20 %        20 %             0 %
+  media                            13 %        20 %             3 %
 
   las cifras de la tabla son aciertos sobre 5 preguntas por tarea.
   tamaño del modelo en las tres columnas: 500M (nominal).
@@ -60,8 +59,8 @@ TAMAÑO 500M
 ==========================================================================
 TAMAÑO 7.000M
 ==========================================================================
-Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 6806.39it/s]
-Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 6682.19it/s]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 38522.60it/s]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 7159.57it/s]
 
 --- 1. «La capital de Francia es» -> ¿qué viene después? ---
   en crudo:
@@ -104,8 +103,8 @@ TAMAÑO 7.000M
   traducir del inglés             100 %        80 %             0 %
   datos del mundo                  40 %        20 %             0 %
   seguir un patrón inventado        0 %         0 %             0 %
-  razonar sobre una frase          60 %        80 %            20 %
-  media                            63 %        57 %            13 %
+  razonar sobre una frase          60 %        60 %             0 %
+  media                            63 %        53 %            10 %
 
   las cifras de la tabla son aciertos sobre 5 preguntas por tarea.
   tamaño del modelo en las tres columnas: 7.000M (nominal).
@@ -113,4 +112,4 @@ TAMAÑO 7.000M
   «adiestrado»: el mismo modelo ya adiestrado, enunciado tal cual.
   «con su formato»: adiestrado, con su formato de conversación real.
 
-Escrito crudo_o_adiestrado.csv
+Escrito ../datos/salidas/crudo_o_adiestrado.csv

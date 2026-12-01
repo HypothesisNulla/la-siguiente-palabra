@@ -1,7 +1,7 @@
 --- selftest ---
 [1] test nulo         un 0,5 no se deja convertir en aciertos de 5
 [2] señal             32.000M en «datos del mundo»: 0 de 5; cambian: ['sumar dos cifras', 'razonar sobre una frase']
-[3] invariante        totales [14, 17, 19] = medias del csv 0,467, 0,567, 0,633 por 30: sí
+[3] invariante        totales [13, 16, 19] = medias del csv 0,433, 0,533, 0,633 por 30: sí
 
 SELFTEST: las tres pruebas pasan.
 
@@ -15,8 +15,8 @@ La batería del capítulo 11 con tres máquinas
 | traducir del inglés | 4 de 5 | 4 de 5 | 4 de 5 |
 | datos del mundo | 1 de 5 | 1 de 5 | 0 de 5 |
 | seguir un patrón inventado | 0 de 5 | 0 de 5 | 3 de 5 |
-| razonar sobre una frase | 3 de 5 | 4 de 5 | 3 de 5 |
-| **en total** | **14 de 30** | **17 de 30** | **19 de 30** |
+| razonar sobre una frase | 2 de 5 | 3 de 5 | 3 de 5 |
+| **en total** | **13 de 30** | **16 de 30** | **19 de 30** |
 
 Las tres, adiestradas y puestas en marcha con el programa de Apple para sus chips (MLX).
 :::
@@ -31,8 +31,8 @@ La misma máquina en los capítulos 12 y 13
 | traducir del inglés | 4 de 5 | 4 de 5 | no |
 | datos del mundo | 1 de 5 | 1 de 5 | no |
 | seguir un patrón inventado | 0 de 5 | 0 de 5 | no |
-| razonar sobre una frase | 4 de 5 | 3 de 5 | sí |
-| **en total** | **17 de 30** | **14 de 30** |  |
+| razonar sobre una frase | 3 de 5 | 2 de 5 | sí |
+| **en total** | **16 de 30** | **13 de 30** |  |
 
 Qwen2.5 7.000M, adiestrada y sin comprimir, con las mismas preguntas y la misma regla. En el capítulo 12, con un programa de uso general (transformers); en este, con el de Apple.
 :::

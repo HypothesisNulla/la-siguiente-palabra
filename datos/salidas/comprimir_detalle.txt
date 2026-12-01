@@ -1,9 +1,8 @@
-Medido el 2026-09-20 en macOS-26.6.2-arm64-arm-64bit; generación determinista (temperatura 0).
+Medido el 2026-12-01 en macOS-26.7.1-arm64-arm-64bit; generación determinista (temperatura 0).
 
 ==============================================================
 7B sin comprimir
 ==============================================================
-Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 3466.63it/s]
 
 --- sumar dos cifras ---
   [sí] 12 + 25 =
@@ -124,23 +123,22 @@ Medido el 2026-09-20 en macOS-26.6.2-arm64-arm-64bit; generación determinista (
                     paz -> azap
 
 --- razonar sobre una frase ---
-  [sí] El vaso no cabía en el cajón porque el vaso era
-       demasiado alto.
+  [sí] El vaso no cabía en el cajón porque era demasiado alto.
        Pregunta: ¿qué era demasiado alto?
        Respuesta: el
   esperada 'vaso' -> vaso
-                     Esta respuesta es correcta
-  [sí] El vaso no cabía en el cajón porque el cajón era
-       demasiado bajo.
+                     Explicación: En
+  [NO] El vaso no cabía en el cajón porque era demasiado bajo.
        Pregunta: ¿qué era demasiado bajo?
        Respuesta: el
-  esperada 'cajón' -> cajón
-                      Puntos a consider
-  [sí] Ana le dio un libro a Luis. Luis lo leyó.
-       Pregunta: ¿quién leyó el libro?
+  esperada 'cajón' -> vaso
+                      Explicación: En
+  [sí] Juan no pudo levantar a su hijo porque era demasiado
+       débil.
+       Pregunta: ¿quién era demasiado débil?
        Respuesta:
-  esperada 'Luis' -> Luis leyó el libro.
-                     Explic
+  esperada 'Juan' -> Juan.
+                     No, la respuesta correcta
   [NO] Hoy es martes.
        Pregunta: ¿qué día será mañana?
        Respuesta:
@@ -153,7 +151,6 @@ Medido el 2026-09-20 en macOS-26.6.2-arm64-arm-64bit; generación determinista (
 ==============================================================
 7B comprimido
 ==============================================================
-Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 2431.79it/s]
 
 --- sumar dos cifras ---
   [sí] 12 + 25 =
@@ -275,23 +272,22 @@ Medido el 2026-09-20 en macOS-26.6.2-arm64-arm-64bit; generación determinista (
                     car
 
 --- razonar sobre una frase ---
-  [sí] El vaso no cabía en el cajón porque el vaso era
-       demasiado alto.
+  [sí] El vaso no cabía en el cajón porque era demasiado alto.
        Pregunta: ¿qué era demasiado alto?
        Respuesta: el
   esperada 'vaso' -> vaso
                      Esta respuesta es correcta
-  [sí] El vaso no cabía en el cajón porque el cajón era
-       demasiado bajo.
+  [NO] El vaso no cabía en el cajón porque era demasiado bajo.
        Pregunta: ¿qué era demasiado bajo?
        Respuesta: el
-  esperada 'cajón' -> cajón
-                      Pregunta: ¿
-  [sí] Ana le dio un libro a Luis. Luis lo leyó.
-       Pregunta: ¿quién leyó el libro?
+  esperada 'cajón' -> vaso
+                      El vaso era el
+  [sí] Juan no pudo levantar a su hijo porque era demasiado
+       débil.
+       Pregunta: ¿quién era demasiado débil?
        Respuesta:
-  esperada 'Luis' -> Luis leyó el libro.
-                     Explic
+  esperada 'Juan' -> Juan.
+                     Explicación: En la
   [NO] Hoy es martes.
        Pregunta: ¿qué día será mañana?
        Respuesta:
@@ -305,7 +301,6 @@ Medido el 2026-09-20 en macOS-26.6.2-arm64-arm-64bit; generación determinista (
 ==============================================================
 32B comprimido
 ==============================================================
-Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 2431.25it/s]
 
 --- sumar dos cifras ---
   [sí] 12 + 25 =
@@ -434,21 +429,20 @@ Medido el 2026-09-20 en macOS-26.6.2-arm64-arm-64bit; generación determinista (
                     cama -> amac
 
 --- razonar sobre una frase ---
-  [sí] El vaso no cabía en el cajón porque el vaso era
-       demasiado alto.
+  [sí] El vaso no cabía en el cajón porque era demasiado alto.
        Pregunta: ¿qué era demasiado alto?
        Respuesta: el
   esperada 'vaso' -> vaso era demasiado alto. La
-  [sí] El vaso no cabía en el cajón porque el cajón era
-       demasiado bajo.
+  [sí] El vaso no cabía en el cajón porque era demasiado bajo.
        Pregunta: ¿qué era demasiado bajo?
        Respuesta: el
   esperada 'cajón' -> cajón
-                      Sí, la
-  [sí] Ana le dio un libro a Luis. Luis lo leyó.
-       Pregunta: ¿quién leyó el libro?
+                      Explicación:
+  [sí] Juan no pudo levantar a su hijo porque era demasiado
+       débil.
+       Pregunta: ¿quién era demasiado débil?
        Respuesta:
-  esperada 'Luis' -> Luis leyó el libro. Según la
+  esperada 'Juan' -> Juan era demasiado débil para lev
   [NO] Hoy es martes.
        Pregunta: ¿qué día será mañana?
        Respuesta:

@@ -214,14 +214,15 @@ def selftest():
     if not ceros:
         fallos.append("test nulo: el recuento encuentra aciertos donde no los hay")
 
-    # 2. SEÑAL IMPLANTADA — lo que el capítulo dice que hay: la de 32.000M acierta sol, pan y
-    #    mar y falla libro y gato; y el capítulo 12 dio 57 % a la de 7.000M adiestrada.
+    # 2. SEÑAL IMPLANTADA — lo medido: la de 32.000M acierta sol, pan y mar y falla libro y gato; y la de 7.000M
+    #    adiestrada del capítulo 12 acierta 16 de 30 (53 %). Orden 252 (1 dic 2026): antes 17 de 30 (57 %); al rehacer
+    #    las tres primeras preguntas de «razonar sobre una frase», esa tarea pasa en esa máquina de 4 a 3 aciertos.
     ok_g = [x["esperada"] for x in r[GRANDE] if x["acierto"]] == ["los", "nap", "ram"]
     media12 = sum(doce.values()) / len(doce)
     print(f"[2] señal implantada  aciertos de la de 32.000M: "
           f"{[x['esperada'] for x in r[GRANDE] if x['acierto']]}; media del capítulo 12: "
           f"{pct(media12, 0)}")
-    if not ok_g or pct(media12, 0) != "57 %":
+    if not ok_g or pct(media12, 0) != "53 %":
         fallos.append("señal: las respuestas o la tabla del capítulo 12 no son las que se esperan")
 
     # 3. INVARIANTE DEL DOMINIO — el acierto de la tarea en la tabla es el que sale de contar las

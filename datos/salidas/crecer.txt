@@ -1,9 +1,8 @@
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Medido el 2026-09-19 en macOS-26.6.2-arm64-arm-64bit; generación determinista (do_sample=False) en procesador.
-Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 28076.27it/s]
-Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 7992.66it/s]
-Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights: 100%|██████████| 434/434 [00:00<00:00, 7303.92it/s]
-Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 7981.93it/s]
+Medido el 2026-12-01 en macOS-26.7.1-arm64-arm-64bit; generación determinista (do_sample=False) en procesador.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 22624.26it/s]
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 7760.64it/s]
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights: 100%|██████████| 434/434 [00:00<00:00, 7615.10it/s]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 7195.18it/s]
 
 tarea                             500M    1.500M    3.000M    7.000M
 --------------------------------------------------------------------
@@ -12,9 +11,9 @@ plurales                          20 %      60 %     100 %      80 %
 traducir del inglés                0 %      80 %     100 %     100 %
 datos del mundo                    0 %       0 %      20 %      40 %
 seguir un patrón inventado         0 %       0 %       0 %       0 %
-razonar sobre una frase           20 %      40 %      60 %      60 %
+razonar sobre una frase           20 %      60 %      80 %      60 %
 --------------------------------------------------------------------
-media                             13 %      47 %      63 %      63 %
+media                             13 %      50 %      67 %      63 %
 
 «500M», «1.500M»…: tamaño nominal del modelo, no el recuento exacto.
 las cifras de la tabla son aciertos sobre 5 preguntas por tarea.

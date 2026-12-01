@@ -122,17 +122,18 @@ def selftest():
     if not (iguales and salto):
         fallos.append("señal: lo dibujado no es el csv, o la traducción no es 0, 4, 5, 5")
 
-    # 3. INVARIANTE — seis tareas, cuatro tamaños, y los totales por tamaño son los de la
-    #    tabla del libro: 4, 14, 19 y 19 de 30.
+    # 3. INVARIANTE — seis tareas, cuatro tamaños, y los totales por tamaño son los medidos: 4, 15, 20 y 19 de 30.
+    #    Orden 252 (1 dic 2026): al rehacer las tres primeras preguntas de «razonar sobre una frase» y volver a medir, esa
+    #    tarea pasa de 1, 2, 3 y 3 aciertos a 1, 3, 4 y 3; antes los totales eran 4, 14, 19 y 19.
     for pal in (COLOR, GRIS):
         dibujar(tamanos, tareas, datos, pal, "/dev/null")
     totales = [sum(datos[t][i] for t in tareas) for i in range(len(tamanos))]
-    ok = len(tareas) == 6 and len(tamanos) == 4 and totales == [4, 14, 19, 19]
+    ok = len(tareas) == 6 and len(tamanos) == 4 and totales == [4, 15, 20, 19]
     print(f"[3] invariante        {len(tareas)} tareas, {len(tamanos)} tamaños, "
           f"totales {totales}: {'bien' if ok else 'MAL'}")
     if not ok:
-        fallos.append("invariante: no son 6 tareas por 4 tamaños, o los totales no son 4, 14, "
-                      "19 y 19")
+        fallos.append("invariante: no son 6 tareas por 4 tamaños, o los totales no son 4, 15, "
+                      "20 y 19")
     print()
     if fallos:
         for f in fallos:

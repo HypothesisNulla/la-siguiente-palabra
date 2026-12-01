@@ -13,8 +13,8 @@ La batería, en los cuatro tamaños
 | traducir del inglés | 0 de 5 | 4 de 5 | 5 de 5 | 5 de 5 |
 | datos del mundo | 0 de 5 | 0 de 5 | 1 de 5 | 2 de 5 |
 | seguir un patrón inventado | 0 de 5 | 0 de 5 | 0 de 5 | 0 de 5 |
-| razonar sobre una frase | 1 de 5 | 2 de 5 | 3 de 5 | 3 de 5 |
-| **en total** | **4 de 30** | **14 de 30** | **19 de 30** | **19 de 30** |
+| razonar sobre una frase | 1 de 5 | 3 de 5 | 4 de 5 | 3 de 5 |
+| **en total** | **4 de 30** | **15 de 30** | **20 de 30** | **19 de 30** |
 
 Cuántas de las cinco preguntas de cada tarea acierta cada tamaño.
 :::
@@ -149,8 +149,8 @@ De cada respuesta va el primer renglón, que es lo único que mira la regla.
 ::: muestra
 Lo que recibe la máquina: una pregunta de «razonar sobre una frase»
 
-    El vaso no cabía en el cajón porque el vaso era
-      demasiado alto.
+    El vaso no cabía en el cajón porque era demasiado
+      alto.
     Pregunta: ¿qué era demasiado alto?
     Respuesta: el
 
@@ -162,7 +162,7 @@ Lo que contesta cada tamaño a esa pregunta de «razonar sobre una frase»
 
 | tamaño | lo que escribe | la regla |
 |--:|:--|:-:|
-| 500M | «100% de la altura del» | falla |
+| 500M | «100% de la altura de» | falla |
 | 1.500M | «vaso» | acierta |
 | 3.000M | «vaso» | acierta |
 | 7.000M | «vaso» | acierta |
@@ -220,7 +220,7 @@ Las mismas respuestas, corregidas por letras
 | traducir del inglés | 0 % | 80 % | 100 % | 100 % |
 | datos del mundo | 15 % | 0 % | 35 % | 40 % |
 | seguir un patrón inventado | 0 % | 0 % | 0 % | 0 % |
-| razonar sobre una frase | 20 % | 40 % | 60 % | 60 % |
+| razonar sobre una frase | 20 % | 60 % | 80 % | 60 % |
 
 Cada número: de las letras de la respuesta correcta, qué parte escribe bien y en su sitio, desde la primera, antes de equivocarse; en promedio de las 5 preguntas.
 

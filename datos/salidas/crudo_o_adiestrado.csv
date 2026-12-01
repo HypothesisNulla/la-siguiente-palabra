@@ -22,7 +22,7 @@ tamaño,columna,clave,a,b,c
 500M,bateria,traducir del inglés,0.000,0.000,0.000
 500M,bateria,datos del mundo,0.000,0.000,0.000
 500M,bateria,seguir un patrón inventado,0.000,0.000,0.000
-500M,bateria,razonar sobre una frase,0.200,0.400,0.200
+500M,bateria,razonar sobre una frase,0.200,0.200,0.000
 7.000M,en crudo,siguiente_palabra, una,0.2657
 7.000M,en crudo,siguiente_palabra, la,0.1255
 7.000M,en crudo,siguiente_palabra, uno,0.0715
@@ -46,4 +46,4 @@ tamaño,columna,clave,a,b,c
 7.000M,bateria,traducir del inglés,1.000,0.800,0.000
 7.000M,bateria,datos del mundo,0.400,0.200,0.000
 7.000M,bateria,seguir un patrón inventado,0.000,0.000,0.000
-7.000M,bateria,razonar sobre una frase,0.600,0.800,0.200
+7.000M,bateria,razonar sobre una frase,0.600,0.600,0.000

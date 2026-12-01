@@ -5,8 +5,8 @@
   traducir del inglés                             80 %                    80 %                    80 %
   datos del mundo                                 20 %                    20 %                     0 %
   seguir un patrón inventado                       0 %                     0 %                    60 %
-  razonar sobre una frase                         60 %                    80 %                    60 %
-  media                                           47 %                    57 %                    63 %
+  razonar sobre una frase                         40 %                    60 %                    60 %
+  media                                           43 %                    53 %                    63 %
 
   las cifras de la tabla son aciertos sobre 5 preguntas por tarea.
   «7.000M», «32.000M»: millones de números (nominal).
@@ -21,9 +21,9 @@
   traducir del inglés                           80 %                     80 %        no
   datos del mundo                               20 %                     20 %        no
   seguir un patrón inventado                     0 %                      0 %        no
-  razonar sobre una frase                       80 %                     60 %        sí
-  media                                         57 %                     47 %
-  en preguntas                              17 de 30                 14 de 30
+  razonar sobre una frase                       60 %                     40 %        sí
+  media                                         53 %                     43 %
+  en preguntas                              16 de 30                 13 de 30
 
 --- 3. LAS PALABRAS AL REVÉS ---
 

@@ -1,4 +1,4 @@
-Medido el 2026-11-17 en macOS-26.7.1-arm64-arm-64bit; generación determinista (do_sample=False), como crudo_o_adiestrado.py.
+Medido el 2026-12-01 en macOS-26.7.1-arm64-arm-64bit; generación determinista (do_sample=False), como crudo_o_adiestrado.py.
 
 ============================================================
 TAMAÑO 500M
@@ -89,8 +89,8 @@ La batería del capítulo 11, en las tres columnas (500M)
 | traducir del inglés | 0 de 5 | 0 de 5 | 0 de 5 |
 | datos del mundo | 0 de 5 | 0 de 5 | 0 de 5 |
 | seguir un patrón inventado | 0 de 5 | 0 de 5 | 0 de 5 |
-| razonar sobre una frase | 1 de 5 | 2 de 5 | 1 de 5 |
-| **en total** | **4 de 30** | **7 de 30** | **2 de 30** |
+| razonar sobre una frase | 1 de 5 | 1 de 5 | 0 de 5 |
+| **en total** | **4 de 30** | **6 de 30** | **1 de 30** |
 
 El mismo modelo de 500 millones: en crudo; adiestrado, con el enunciado tal cual; y adiestrado, dentro de su formato de conversación. La regla es la del capítulo 11.
 :::
@@ -252,8 +252,8 @@ La batería del capítulo 11, en las tres columnas (7.000M)
 | traducir del inglés | 5 de 5 | 4 de 5 | 0 de 5 |
 | datos del mundo | 2 de 5 | 1 de 5 | 0 de 5 |
 | seguir un patrón inventado | 0 de 5 | 0 de 5 | 0 de 5 |
-| razonar sobre una frase | 3 de 5 | 4 de 5 | 1 de 5 |
-| **en total** | **19 de 30** | **17 de 30** | **4 de 30** |
+| razonar sobre una frase | 3 de 5 | 3 de 5 | 0 de 5 |
+| **en total** | **19 de 30** | **16 de 30** | **3 de 30** |
 
 El mismo modelo de 7.000 millones: en crudo; adiestrado, con el enunciado tal cual; y adiestrado, dentro de su formato de conversación. La regla es la del capítulo 11.
 :::

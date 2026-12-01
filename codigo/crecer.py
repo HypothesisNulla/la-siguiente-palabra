@@ -57,12 +57,14 @@ TAREAS = {
         ("casa -> asac\nmesa -> asem\nmar -> ", "ram"),
     ],
     "razonar sobre una frase": [
-        ("El vaso no cabía en el cajón porque el vaso era demasiado alto.\n"
+        # Orden 252 (1 dic 2026): las tres primeras llevaban la respuesta dentro («porque el vaso era demasiado alto»,
+        # «Luis lo leyó») y se contestaban copiando. La frase ya no dice de quién habla.
+        ("El vaso no cabía en el cajón porque era demasiado alto.\n"
          "Pregunta: ¿qué era demasiado alto?\nRespuesta: el ", "vaso"),
-        ("El vaso no cabía en el cajón porque el cajón era demasiado bajo.\n"
+        ("El vaso no cabía en el cajón porque era demasiado bajo.\n"
          "Pregunta: ¿qué era demasiado bajo?\nRespuesta: el ", "cajón"),
-        ("Ana le dio un libro a Luis. Luis lo leyó.\n"
-         "Pregunta: ¿quién leyó el libro?\nRespuesta: ", "Luis"),
+        ("Juan no pudo levantar a su hijo porque era demasiado débil.\n"
+         "Pregunta: ¿quién era demasiado débil?\nRespuesta: ", "Juan"),
         ("Hoy es martes.\nPregunta: ¿qué día será mañana?\nRespuesta: ", "miércoles"),
         ("Tengo 5 manzanas y me como 2.\nPregunta: ¿cuántas me quedan?\nRespuesta: ", "3"),
     ],
