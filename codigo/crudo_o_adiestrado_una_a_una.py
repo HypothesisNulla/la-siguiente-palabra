@@ -10,7 +10,8 @@ ver paso a paso, ya en tablas de libro (formato.py, tabla_editorial):
      una: el primer trozo, el segundo sabiendo el primero, la palabra entera (uno por otro) y la
      forma sin tilde, de un solo trozo.
   2. La pregunta sola, en crudo: la lista justo antes de escribir la ciudad, las tres ciudades
-     enteras y lo que escribe. En la pequeña sale Nápoles.
+     enteras y lo que escribe. En la pequeña sale Nápoles. Y, desde la Orden 261, la misma lista y lo
+     que escribe la adiestrada (en la pequeña, París).
   3. La batería del capítulo 11 en tres columnas (crudo, adiestrado, adiestrado con su formato),
      comprobada contra la de crudo_o_adiestrado.csv.
   4. Una pregunta de la batería en las tres columnas: lo que recibe cada una y lo que escribe.
@@ -52,6 +53,11 @@ NOTA_PREGUNTA_SOLA = {
     "500M": "Qwen2.5 500M en crudo, con la pregunta delante, justo antes de escribir "
             "la ciudad. La «N» es el principio de Nápoles.",
 }
+# Orden 261 (1 dic 2026): la misma prueba con la versión adiestrada, también sin sorteo (do_sample=False) y con la
+# pregunta tal cual. El capítulo 12 dice que la adiestrada, esta vez, acierta, pero que elige igual, trozo a trozo, el más
+# probable; este programa guarda lo que escribe y la lista que tiene justo antes de la ciudad.
+NOTA_PREGUNTA_SOLA_ADIESTRADA = ("Qwen2.5 {etiqueta} adiestrada, con la misma pregunta delante, justo antes de escribir "
+                                 "la ciudad. Acaba escribiendo «{frase}»")
 
 # ==========================================================
 
@@ -59,6 +65,7 @@ import argparse
 import csv
 import datetime
 import platform
+import re
 import sys
 import textwrap
 
@@ -376,6 +383,20 @@ def selftest():
     return 0
 
 
+def tabla_pregunta_sola_adiestrada(etiqueta, llevado, pares, ciudades, entero):
+    """Orden 261: la lista justo antes de la ciudad, en la versión adiestrada, y lo que acaba escribiendo."""
+    frase = re.split(r"(?<=[.!?])\s", entero.split("\n")[0].strip())[0]     # la primera oración
+    if etiqueta == "500M":
+        assert pares[0][0].strip() == "Par" and "París" in frase, (
+            "el capítulo 12 dice que la adiestrada de 500M acierta: tiene que escribir París y llevar su primer trozo "
+            f"el primero de la lista; escribe {frase!r}")
+    return tabla_editorial(
+        f"La pregunta sola, adiestrada: lo que puede venir detrás de «{llevado}»",
+        ["trozo siguiente", "probabilidad", ""],
+        [[trozo(visible(w)), pct(v, 1), barra(v)] for w, v in pares], "idi",
+        rayas(pares) + [NOTA_PREGUNTA_SOLA_ADIESTRADA.format(etiqueta=etiqueta, frase=frase)])
+
+
 # --------------------------- principal ---------------------------
 
 def imprimir(bloques):
@@ -404,6 +425,7 @@ def main():
         del mod_b
         tok_i, mod_i = cap12.cargar(instruido)
         pares_i, paris_i = lista_y_paris(tok_i, mod_i)
+        sola_i = pregunta_sola(tok_i, mod_i)
         cols += [responder(tok_i, mod_i, False), responder(tok_i, mod_i, True)]
         del mod_i
         comprobar(etiqueta, cols, tabla)
@@ -415,6 +437,7 @@ def main():
                         "La misma frase sola, sin pregunta ni formato de conversación."),
             tabla_paris([("en crudo", paris_b), ("adiestrado", paris_i)], etiqueta),
             *tablas_pregunta_sola(etiqueta, *sola),
+            tabla_pregunta_sola_adiestrada(etiqueta, *sola_i),
         ])
         print(f"(las respuestas reproducen la batería de {CSV_TABLA})\n")
         imprimir([tabla_bateria(etiqueta, cols), *tablas_una_pregunta(tok_i, cols, etiqueta)])

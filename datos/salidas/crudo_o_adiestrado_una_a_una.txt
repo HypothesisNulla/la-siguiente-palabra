@@ -77,6 +77,21 @@ Las tres ciudades enteras, en ese mismo punto (500M)
 La probabilidad de cada ciudad entera, con todos sus trozos, frente al puesto de su primer trozo en la lista. Como ciudad entera gana París; como trozo, la «N» de Nápoles.
 :::
 
+::: tabla
+La pregunta sola, adiestrada: lo que puede venir detrás de «La capital de Francia es»
+
+| trozo siguiente | probabilidad |  |
+|:--|--:|:--|
+| `_Par` | 78,4 % | [barra:78.4] |
+| `_N` | 4,7 % | [barra:4.7] |
+| `_la` | 2,9 % | [barra:2.9] |
+| `_Paris` | 2,7 % | [barra:2.7] |
+| `_Lond` | 1,6 % | [barra:1.6] |
+| `_PAR` | 1,3 % | [barra:1.3] |
+
+Qwen2.5 500M adiestrada, con la misma pregunta delante, justo antes de escribir la ciudad. Acaba escribiendo «La capital de Francia es París.»
+:::
+
 (las respuestas reproducen la batería de ../datos/salidas/crudo_o_adiestrado.csv)
 
 ::: tabla
@@ -238,6 +253,21 @@ Las tres ciudades enteras, en ese mismo punto (7.000M)
 | Roma | `_Roma` | menos de 0,1 % | 50 |
 
 La probabilidad de cada ciudad entera, con todos sus trozos, frente al puesto de su primer trozo en la lista. Gana París, como ciudad entera y como trozo.
+:::
+
+::: tabla
+La pregunta sola, adiestrada: lo que puede venir detrás de «La capital de Francia es»
+
+| trozo siguiente | probabilidad |  |
+|:--|--:|:--|
+| `_Par` | 98,4 % | [barra:98.4] |
+| `_Paris` | 1,4 % | [barra:1.4] |
+| `_**` | 0,1 % | [barra:0.1] |
+| `Par` | 0,1 % | [barra:0.1] |
+| `_PAR` | 0,0 % | [barra:0.0] |
+| `_la` | 0,0 % | [barra:0.0] |
+
+Qwen2.5 7.000M adiestrada, con la misma pregunta delante, justo antes de escribir la ciudad. Acaba escribiendo «La capital de Francia es París.»
 :::
 
 (las respuestas reproducen la batería de ../datos/salidas/crudo_o_adiestrado.csv)

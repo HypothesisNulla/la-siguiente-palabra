@@ -36,8 +36,10 @@ JERGA_ADMITIDA = {'anexo-a04-retropropagacion.md': ('gradiente',)}
 # prohibida («Tokens» en «Context Rot: How Increasing Input Tokens Impacts LLM Performance», de Chroma, que cita el A13). Se
 # quita de la línea SOLO ese título entero, SOLO en los ficheros de esta lista; el resto de la línea se vigila igual.
 # Orden 188 (21 nov 2026): «Backpropagation and the brain», el artículo de Lillicrap y otros (2020) que cita el A15.
+# Orden 262 (1 dic 2026): término del informe de Qwen2.5, citado entre comillas en la nota a9-sitio-hoy del A9.
 TITULOS_EN_INGLES = {'Context Rot: How Increasing Input Tokens Impacts LLM Performance': ('anexo-a13-donde-se-rompe.md',),
-                     'Backpropagation and the brain': ('anexo-a15-y-esto-es-inteligencia.md',)}
+                     'Backpropagation and the brain': ('anexo-a15-y-esto-es-inteligencia.md',),
+                     'Rotary Positional Embeddings (RoPE)': ('anexo-a09-quitar.md',)}
 MATE   = re.compile(r'[=∑∏√∫±×·⋅≈≤≥^]|\b\d+\s*[*/]\s*\d+')
 CODIGO = re.compile(r'^\s*(```|import |def |>>> )')
 # Envoltorio de imprenta para los trozos que la fuente del libro no dibuja (chino, tailandés,
