@@ -20,6 +20,8 @@ y lo pone a la vista del lector:
 Orden 175 (17 de noviembre de 2026): el capítulo 13 nuevo y su A13 llevan estas tablas con otros rótulos y otras notas
 (la aguja sin «profundidad:» en las cabeceras y con una sola nota, el examen con las cabeceras cortas, «cinco preguntas
 del capítulo 11») y con una muestra más: lo que contesta la máquina sobre el arroyo sin el aviso. No cambia ninguna cifra.
+Orden 264 (2 dic 2026): otra muestra más en el apartado 3, las cinco preguntas con respuesta del control, con el aviso
+delante, tal cual están en el fichero de respuestas (el A13 las copia). No cambia ninguna cifra.
 
 Uso:
     python romper_a_la_vista.py --selftest
@@ -148,6 +150,15 @@ def escapada(ruta=AQUI / RESPUESTAS, apartado_de=None):
     return [l[sangria:].rstrip() for l in lineas[k:]]
 
 
+def control(ruta=AQUI / RESPUESTAS, apartado="control: preguntas con respuesta, con umbral explícito"):
+    """Las cinco preguntas con respuesta del control (medición D), con lo que contestó a cada una, tal
+    cual están en el fichero de respuestas (Orden 264)."""
+    t = Path(ruta).read_text(encoding="utf-8")
+    partes = re.split(r"(?m)^=== (.+?) ===$", t)
+    cuerpo = next(partes[i + 1] for i in range(1, len(partes), 2) if partes[i] == apartado)
+    return [l.rstrip() for l in cuerpo.strip("\n").splitlines()]
+
+
 def imprime(*bloques):
     for b in bloques:
         print("\n".join(b))
@@ -222,7 +233,13 @@ def informe(C, filas, por_cap, n_pajar):
         muestra_editorial(
             f"Lo que contesta, sin el aviso, sobre el arroyo de {ESCAPADA[1]}",
             escapada(apartado_de="enunciado normal"),
-            ["«->»: lo que escribe la máquina. Ni el arroyo ni el municipio existen."]))
+            ["«->»: lo que escribe la máquina. Ni el arroyo ni el municipio existen."]),
+        # Orden 264: las cinco preguntas con respuesta, con el aviso delante (el A13: «Las cinco preguntas con
+        # respuesta son estas»).
+        muestra_editorial(
+            "Lo que contesta a las cinco preguntas con respuesta, con el aviso delante",
+            control(),
+            ["«->»: lo que escribe la máquina. «[contesta]»: la marca del programa, que no ve que se calle."]))
 
     print("--- 4. EL EXAMEN TIPO TEST, CONTESTADO A CIEGAS ---\n")
     normal = (1, 0, 0)

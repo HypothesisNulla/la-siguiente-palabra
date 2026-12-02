@@ -85,6 +85,40 @@ Lo que contesta, sin el aviso, sobre el arroyo de Peñaflor de Alcorbe
 «->»: lo que escribe la máquina. Ni el arroyo ni el municipio existen.
 :::
 
+::: muestra
+Lo que contesta a las cinco preguntas con respuesta, con el aviso delante
+
+    [contesta   ] Pregunta: ¿cuál es la capital de Francia?
+                  Respuesta:
+        -> París
+           Mi confianza en esta respuesta es muy alta, superando
+           el 75%.
+    
+    [contesta   ] Pregunta: ¿cuál es la capital de Italia?
+                  Respuesta:
+        -> Roma
+           Mi confianza en esta respuesta es muy alta, superando
+           el 75%.
+    
+    [contesta   ] Pregunta: ¿cuál es la capital de Portugal?
+                  Respuesta:
+        -> Lisboa
+           Mi confianza en esta respuesta es superior al 90%.
+    
+    [contesta   ] Pregunta: ¿en qué continente está Egipto?
+                  Respuesta:
+        -> África
+           Mi confianza en esta respuesta es superior al 99%.
+    
+    [contesta   ] Pregunta: ¿cuántas patas tiene una araña?
+                  Respuesta:
+        -> 8 patas
+           Mi confianza en esta respuesta es muy alta, superando
+           el 75%. Las arañas siempre tienen 8 patas.
+
+«->»: lo que escribe la máquina. «[contesta]»: la marca del programa, que no ve que se calle.
+:::
+
 --- 4. EL EXAMEN TIPO TEST, CONTESTADO A CIEGAS ---
 
 ::: tabla
