@@ -244,7 +244,7 @@ def main():
         print()
         print("\n".join(tabla_editorial(
             f"Aritmética con palabras, {etiqueta}",
-            ["la cuenta", "la buscada", "¿sale entre las 5 primeras?", "las 3 primeras"],
+            ["el cálculo", "la buscada", "¿sale entre las 5 primeras?", "las 3 primeras"],
             filas, "iici",
             [f"Aciertos: {aciertos} de {evaluadas} evaluadas."])))
 

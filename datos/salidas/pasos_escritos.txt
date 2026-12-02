@@ -16,7 +16,7 @@ Acierta: el número de detrás de «Resultado:» es el producto exacto.
 :::
 
 ::: muestra
-Una cuenta escrita paso a paso que acierta
+Un cálculo escrito paso a paso que acierta
 
     Pregunta: ¿Cuánto es 6396 por 7576?
     

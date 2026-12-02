@@ -1,4 +1,4 @@
-Cuentas, no tiempos: esta parte no depende de la máquina.
+Cálculos, no tiempos: esta parte no depende de la máquina.
 Lo medido con el reloj viene de ../datos/salidas/editar_contexto.csv
 (eso sí depende de la máquina: MacBook Pro M4 Max, 36 GB, GPU).
 

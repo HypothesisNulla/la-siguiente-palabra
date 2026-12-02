@@ -202,7 +202,7 @@ El tamaño de cada camino
 | de hermano a hermana | 2,16 |
 | de hijo a hija | 2,50 |
 
-Camino: la resta de las dos listas, número a número. Tamaño: la misma cuenta que el de una lista.
+Camino: la resta de las dos listas, número a número. Tamaño: el mismo cálculo que el de una lista.
 :::
 
 ::: tabla
@@ -285,7 +285,7 @@ El cálculo del parecido, con los 3 primeros números
 | 3.º | 0,505 | 0,441 | 0,222 |
 | **la suma** |  |  | **0,312** |
 
-Son los tres primeros números de «caballo» y de «corcel», después de entrenar. Con los cien, la cuenta es la misma, solo que más larga.
+Son los tres primeros números de «caballo» y de «corcel», después de entrenar. Con los cien, el cálculo es el mismo, solo que más largo.
 :::
 
 ::: tabla

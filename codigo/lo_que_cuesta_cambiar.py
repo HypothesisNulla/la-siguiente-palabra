@@ -217,7 +217,7 @@ def leer_medido(ruta=MEDIDO):
 def imprimir(medidas, medido, n_total):
     """Las tablas editoriales (L24, 9 de octubre; regla 6 ter). Las cuentas no cambian."""
     leyenda = " ".join(LEYENDA_MODELOS)
-    out = ["Cuentas, no tiempos: esta parte no depende de la máquina.",
+    out = ["Cálculos, no tiempos: esta parte no depende de la máquina.",
            f"Lo medido con el reloj viene de {MEDIDO}",
            "(eso sí depende de la máquina: MacBook Pro M4 Max, 36 GB, GPU).", ""]
     a, b = (n for n, _, _ in MODELOS)

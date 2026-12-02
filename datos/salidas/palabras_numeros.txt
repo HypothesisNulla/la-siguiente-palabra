@@ -21,7 +21,7 @@ Una palabra que sale menos de 10 veces en el texto no tiene lista de números pr
 ::: tabla
 Aritmética con palabras, con un libro (el *Quijote*)
 
-| la cuenta | la buscada | ¿sale entre las 5 primeras? | las 3 primeras |
+| el cálculo | la buscada | ¿sale entre las 5 primeras? | las 3 primeras |
 |:--|:--|:-:|:--|
 | rey, menos hombre, más mujer | reina | no | llegaron, haré, este |
 | padre, menos hombre, más mujer | madre | no | haré, grandeza, honra |
@@ -62,7 +62,7 @@ Las cinco vecinas más próximas de «mujer»
 ::: tabla
 Aritmética con palabras, con una biblioteca (300 libros)
 
-| la cuenta | la buscada | ¿sale entre las 5 primeras? | las 3 primeras |
+| el cálculo | la buscada | ¿sale entre las 5 primeras? | las 3 primeras |
 |:--|:--|:-:|:--|
 | rey, menos hombre, más mujer | reina | sí | esposa, isabel, muger |
 | padre, menos hombre, más mujer | madre | sí | madre, esposa, hija |

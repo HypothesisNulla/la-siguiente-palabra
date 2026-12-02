@@ -42,7 +42,7 @@ los pesos y el listón salen enteros, sin multiplicar nada.
 
   el listón: 0. Dice «es un 4» si el total pasa de ahí.
 
-3. LA CUENTA DEL 4: TINTA POR PESO, PUNTO A PUNTO
+3. EL CÁLCULO DEL 4: TINTA POR PESO, PUNTO A PUNTO
 
 ::: tabla
 Tres puntos, para ver cómo va
@@ -85,7 +85,7 @@ Un 4 y un 1, contra el listón
 | un 4 | 4.979 | 0 | sí |
 | un 1 | -2.650 | 0 | no |
 
-La misma cuenta, tinta por peso en los 64 puntos, sumada. El 1 es el dígito que el comité más veces tomó por un 4 mientras aprendía.
+El mismo cálculo, tinta por peso en los 64 puntos, sumado. El 1 es el dígito que el comité más veces tomó por un 4 mientras aprendía.
 :::
 
 4. EL 4 MEDIO, LA MEDIA DE LOS OTROS NUEVE Y SU DIFERENCIA

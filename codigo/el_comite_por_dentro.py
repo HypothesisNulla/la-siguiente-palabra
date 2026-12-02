@@ -312,7 +312,7 @@ def main():
     L += ["", "2. LO QUE APRENDIÓ: EL PESO DE CADA PUNTO", ""]
     L += cuadricula(casos, 6)
     L += ["", f"  el listón: {miles(liston)}. Dice «es un {DIGITO_SI}» si el total pasa de ahí.",
-          "", f"3. LA CUENTA DEL {DIGITO_SI}: TINTA POR PESO, PUNTO A PUNTO"]
+          "", f"3. EL CÁLCULO DEL {DIGITO_SI}: TINTA POR PESO, PUNTO A PUNTO"]
     # Desde el 9 oct 2026 lo que va al libro (la cuenta y el parecido) sale en tablas de libro
     # (formato.py; REGLAS 6 ter); las cuadrículas, que el libro enseña como figuras, siguen igual.
     for l in comprobar_ancho([l.rstrip() for l in L], ANCHO_CAJA):
@@ -345,7 +345,7 @@ def main():
         ["dibujo", "total", "listón", "¿pasa del listón?"],
         [[f"un {d}", miles(int(total[i])), miles(liston), "sí" if total[i] > liston else "no"]
          for d, i in ((DIGITO_SI, i_si), (rival, i_no))], "iddc",
-        [f"La misma cuenta, tinta por peso en los {LADO * LADO} puntos, sumada. El {rival} es el "
+        [f"El mismo cálculo, tinta por peso en los {LADO * LADO} puntos, sumado. El {rival} es el "
          f"dígito que el comité más veces tomó por un {DIGITO_SI} mientras aprendía."]))
     for t in T:
         print()

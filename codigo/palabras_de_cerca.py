@@ -414,7 +414,7 @@ def bloque_caminos(m, rng):
         "El tamaño de cada camino", ["camino", "tamaño"],
         [[nombre_camino(x, y), coma(float(np.linalg.norm(d)), 2)] for (x, y), d in difs.items()],
         "id",
-        ["Camino: la resta de las dos listas, número a número. Tamaño: la misma cuenta que el "
+        ["Camino: la resta de las dos listas, número a número. Tamaño: el mismo cálculo que el "
          "de una lista."])
     claves = list(difs)
     pares, filas = [], []
@@ -484,7 +484,7 @@ def bloque_cuenta(m):
         f"El cálculo del parecido, con los {NUMEROS_CUENTA} primeros números",
         ["posición", a, b, "uno por otro"], filas, "cddd",
         [f"Son los {letra(NUMEROS_CUENTA)} primeros números de «{a}» y de «{b}», después de "
-         f"entrenar. Con los {letra(DIMENSION)}, la cuenta es la misma, solo que más larga."])
+         f"entrenar. Con los {letra(DIMENSION)}, el cálculo es el mismo, solo que más largo."])
     tamanos = tabla_editorial(
         "El tamaño de cada lista", ["", a, b],
         [["cada número por sí mismo, sumados", coma(ta2, 3), coma(tb2, 3)],

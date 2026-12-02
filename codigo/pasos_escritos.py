@@ -168,7 +168,7 @@ def main():
     print()
     ej = next((f for f in filas if f["numero"] == f["prod"]), None)
     mal = next((f for f in filas if f["numero"] != f["prod"]), None)
-    for f, titulo in [(ej, "Una cuenta escrita paso a paso que acierta"),
+    for f, titulo in [(ej, "Un cálculo escrito paso a paso que acierta"),
                       (mal, "Un cálculo escrito paso a paso que falla")]:
         if f is None:
             print(f"({titulo}: no hay ninguna.)")
