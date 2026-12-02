@@ -46,9 +46,14 @@ PASOS = 150            # trozos generados por frase
 
 # Un bucle es un tramo final que se repite. PERIODO_MAXIMO es lo más largo que puede ser
 # el trozo que se repite, y REPETICIONES cuántas veces seguidas tiene que repetirse para
-# llamarlo bucle. Tres repeticiones seguidas de hasta veinte trozos es lo que cualquiera
-# llamaría «se ha atascado»; con dos, una anáfora legítima («y más, y más») ya contaría.
-PERIODO_MAXIMO = 20
+# llamarlo bucle. Tres repeticiones seguidas es lo que cualquiera llamaría «se ha atascado»;
+# con dos, una anáfora legítima («y más, y más») ya contaría.
+# Orden 277 (2 dic 2026): PERIODO_MAXIMO pasa de 20 a 40. Con 20, el programa decía «0 de 6», pero
+# leyendo a mano las seis salidas guardadas, cuatro acaban repitiendo la misma frase hasta el final y
+# esas frases miden de 21 a 36 trozos (tortilla 21, ingredientes 24, Francia 32, tren 36): eran más
+# largas que el tope y el detector no las veía. No cambia lo que se mide (los trozos), solo lo largo
+# de lo que se llama bucle; 40 por tres repeticiones son 120 de los 150 trozos de cada frase.
+PERIODO_MAXIMO = 40
 REPETICIONES = 3
 
 CASI_SEGURO = 0.90     # a partir de aquí el paso no es una elección, es un trámite
@@ -128,12 +133,16 @@ def selftest(tok, modelo):
     # 2. SEÑAL IMPLANTADA — un bucle de tres trozos repetido cuatro veces al final, y la
     #    continuación de palabra del propio capítulo: «Franc» + «ia».
     con_bucle = bucle(["x", "y"] + ["uno", "dos", "tres"] * 4)
+    # Orden 277: un bucle largo, de 36 trozos (como el del tren), repetido tres veces. Con el tope
+    # antiguo de 20 no se veía.
+    largo = bucle(["x", "y"] + [f"t{i}" for i in range(36)] * 3)
     pegado = continua_palabra("La capital de Francia es la ciudad más grande de Franc", "ia")
     print(f"[2] señal implantada  bucle de tres repetido cuatro veces: periodo "
-          f"{con_bucle} (tiene que ser 3); «Franc»+«ia»: {'se pega' if pegado else 'NO SE PEGA'}")
-    if con_bucle != 3 or not pegado:
-        fallos.append(f"señal implantada: periodo {con_bucle} (esperado 3); «ia» detrás de "
-                      f"«Franc» {'no ' if not pegado else ''}cuenta como continuación")
+          f"{con_bucle} (tiene que ser 3); bucle de 36 repetido tres veces: periodo {largo} "
+          f"(tiene que ser 36); «Franc»+«ia»: {'se pega' if pegado else 'NO SE PEGA'}")
+    if con_bucle != 3 or largo != 36 or not pegado:
+        fallos.append(f"señal implantada: periodo {con_bucle} (esperado 3) y {largo} (esperado 36); "
+                      f"«ia» detrás de «Franc» {'no ' if not pegado else ''}cuenta como continuación")
 
     # 3. INVARIANTE DEL DOMINIO — elegir siempre lo más probable es determinista, así que
     #    dos recorridos de la misma frase tienen que dar los mismos trozos; y cada paso es

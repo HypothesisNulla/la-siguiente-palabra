@@ -1,19 +1,19 @@
 máquina: arm64, Darwin 25.6.0, procesador
-modelo: Qwen/Qwen2.5-0.5B en float32   fecha: 2026-10-09
+modelo: Qwen/Qwen2.5-0.5B en float32   fecha: 2026-12-02
 se seleccionan siempre los trozos más probables, 150 por frase
 
 --- 1. DE CADA CIEN PASOS, ¿CUÁNTOS ESTÁN ABIERTOS? ---
 frase de arranque                termina    casi  acaba en
                                  palabra  seguro     bucle
 ------------------------------ --------- ------- ---------
-La capital de Francia es            25 %    72 %        no
-Era una mañana de invierno …        21 %    46 %        no
-Los tres ingredientes princ…        21 %    58 %        no
+La capital de Francia es            25 %    72 % sí, de 32
+Era una mañana de invierno …        21 %    46 % sí, de 36
+Los tres ingredientes princ…        21 %    58 % sí, de 24
 Un termómetro sirve para            18 %    53 %        no
-Para hacer una tortilla de …        34 %    73 %        no
+Para hacer una tortilla de …        34 %    73 % sí, de 21
 El ayuntamiento anunció aye…        22 %    40 %        no
 ------------------------------ --------- ------- ---------
-las seis juntas                     23 %    57 %    0 de 6
+las seis juntas                     23 %    57 %    4 de 6
 
 «termina palabra»: el trozo se pega al anterior y alarga la
 misma palabra, como «ia» detrás de «Franc».
@@ -35,4 +35,4 @@ paso       trozo  probabilidad  ¿qué es?
 
 de los ocho pasos, 1 termina una palabra y en 7 hay varias posibles.
 
-Escrito elegir_lo_mas_probable.csv
+Escrito ../datos/salidas/elegir_lo_mas_probable.csv
