@@ -41,6 +41,7 @@ Uso:
 # ======================= CONSTANTES =======================
 
 SALIDA_PALABRAS_NUMEROS = "../datos/salidas/palabras_numeros.txt"
+SALIDA_CAMINOS_AL_AZAR = "../datos/salidas/palabras_de_cerca_caminos_al_azar.csv"   # las 200 comparaciones al azar
 
 PALABRA_TAREA = "caballo"
 TRES_PALABRAS = ["caballo", "corcel", "lunes"]     # «lunes»: la del capítulo 1
@@ -86,6 +87,7 @@ EN_LETRA = {3: "tres", 5: "cinco", 6: "seis", 100: "cien"}
 # ==========================================================
 
 import argparse
+import csv
 import os
 import platform
 import random
@@ -613,6 +615,25 @@ def main():
     for titulo, bloques in secciones:
         print(f"--- {titulo} ---\n")
         imprimir(*bloques)
+    guardar_caminos_al_azar(m)
+
+
+def guardar_caminos_al_azar(m):
+    """Guarda cada una de las comparaciones entre caminos de palabras sacadas al azar (las que
+    promedia la fila «caminos entre palabras sacadas al azar» de la sección 7), con la misma
+    semilla, y las dos medias: con signo (la del libro) y sin signo (los parecidos de un lado
+    y los del otro no se compensan). No cambia nada de lo que imprime el programa."""
+    from la_misma_direccion import referencia_al_azar
+    azar = referencia_al_azar(m.wv)
+    ruta = os.path.join(AQUI, SALIDA_CAMINOS_AL_AZAR)
+    with open(ruta, "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["clave", "n", "valor"])
+        for k, v in enumerate(azar, 1):
+            w.writerow(["comparacion", k, f"{v:.6f}"])
+        w.writerow(["media_con_signo", len(azar), f"{float(np.mean(azar)):.6f}"])
+        w.writerow(["media_sin_signo", len(azar), f"{float(np.mean(np.abs(azar))):.6f}"])
+    print(f"Escrito {SALIDA_CAMINOS_AL_AZAR}", file=sys.stderr)
 
 if __name__ == "__main__":
     main()
