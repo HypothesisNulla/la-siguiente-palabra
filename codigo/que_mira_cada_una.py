@@ -163,7 +163,19 @@ def media_de_varias(funcion, semilla=SEMILLA):
 
     Se usan las mismas semillas que barrido_de_anchura, para que las dos tablas del capítulo
     hablen de los mismos cinco entrenamientos y no de dos conjuntos parecidos."""
-    a = [funcion(semilla + 1000 * k) for k in range(REPETICIONES)]
+    return resumen(tiradas(funcion, semilla))
+
+
+def tiradas(funcion, semilla=SEMILLA):
+    """El acierto de cada una de las REPETICIONES tiradas, en orden de semilla (la semilla de
+    la tirada k es semilla + 1000 * k). Orden 270 (2 dic 2026): antes solo se guardaba el
+    resumen; ahora el CSV guarda también cada tirada, para poder comparar semilla a semilla
+    «una capa» con «dos capas». Es la misma cuenta de siempre: no cambia ninguna cifra."""
+    return [funcion(semilla + 1000 * k) for k in range(REPETICIONES)]
+
+
+def resumen(a):
+    """(media, peor, mejor) de una lista de aciertos."""
     return float(np.mean(a)), float(np.min(a)), float(np.max(a))
 
 
@@ -273,7 +285,7 @@ def imprimir_l24(m, sola, con_capa):
     return a, b, r
 
 
-def guardar(m, aciertos, parecido, sola, con_capa):
+def guardar(m, aciertos, parecido, sola, con_capa, tiradas_sola, tiradas_con_capa):
     with open(SALIDA_CSV, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["medicion", "cual", "valor"])
@@ -285,6 +297,10 @@ def guardar(m, aciertos, parecido, sola, con_capa):
             w.writerow([nombre, "media", f"{media:.4f}"])
             w.writerow([nombre, "peor", f"{peor:.4f}"])
             w.writerow([nombre, "mejor", f"{mejor:.4f}"])
+        # Orden 270: el acierto de cada tirada, con su semilla (cual = «tirada_k_semilla_S»).
+        for nombre, lista in (("una_raya_sola", tiradas_sola), ("con_capa", tiradas_con_capa)):
+            for k, a in enumerate(lista):
+                w.writerow([nombre, f"tirada_{k + 1}_semilla_{SEMILLA + 1000 * k}", f"{a:.4f}"])
         w.writerow(["red_entera", "", f"{m['entera']:.4f}"])
         for j, a in enumerate(aciertos, 1):
             w.writerow(["una_sola", j, f"{a:.4f}"])
@@ -355,11 +371,12 @@ def main():
     m = entrenar_con_capa()
     aciertos = acierto_de_cada_una(m)
     parecido = parecido_maximo(m["red"])
-    sola = media_de_varias(una_raya_sola)
-    con_capa = media_de_varias(lambda sem: entrenar_con_capa(sem, EN_MEDIO)["entera"])
+    tiradas_sola = tiradas(una_raya_sola)
+    tiradas_con_capa = tiradas(lambda sem: entrenar_con_capa(sem, EN_MEDIO)["entera"])
+    sola, con_capa = resumen(tiradas_sola), resumen(tiradas_con_capa)
     imprimir(m, aciertos, parecido, sola, con_capa)
     imprimir_l24(m, sola, con_capa)
-    guardar(m, aciertos, parecido, sola, con_capa)
+    guardar(m, aciertos, parecido, sola, con_capa, tiradas_sola, tiradas_con_capa)
     return 0
 
 

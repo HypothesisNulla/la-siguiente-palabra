@@ -5,6 +5,16 @@ una_raya_sola,mejor,0.9296
 con_capa,media,0.9785
 con_capa,peor,0.9630
 con_capa,mejor,0.9870
+una_raya_sola,tirada_1_semilla_20260916,0.9037
+una_raya_sola,tirada_2_semilla_20261916,0.9111
+una_raya_sola,tirada_3_semilla_20262916,0.9241
+una_raya_sola,tirada_4_semilla_20263916,0.9296
+una_raya_sola,tirada_5_semilla_20264916,0.9259
+con_capa,tirada_1_semilla_20260916,0.9630
+con_capa,tirada_2_semilla_20261916,0.9870
+con_capa,tirada_3_semilla_20262916,0.9870
+con_capa,tirada_4_semilla_20263916,0.9796
+con_capa,tirada_5_semilla_20264916,0.9759
 red_entera,,0.9630
 una_sola,1,0.6778
 una_sola,2,0.6519
