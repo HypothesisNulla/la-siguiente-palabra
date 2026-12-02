@@ -153,7 +153,7 @@ def main():
     largos = sorted(f["trozos"] for f in filas)
     mediana = (largos[9] + largos[10]) // 2
     print("\n".join(tabla_editorial(
-        f"Multiplicar escribiendo la cuenta paso a paso ({nombre.split()[0]})",
+        f"Multiplicar escribiendo el cálculo paso a paso ({nombre.split()[0]})",
         ["lo que se cuenta", "de 20"],
         [["aciertos", f"{aciertos}"],
          ["terminan con «Resultado:»", f"{con_resultado}"],
@@ -163,13 +163,13 @@ def main():
          # MAX_NUEVOS_PASOS) y que se lea el último número si falta «Resultado:» (`leer_resultado`) ya
          # no van en la nota.
          f"El modelo grande, sin calculadora, con las mismas {EN_LETRA[N_PREGUNTAS]} multiplicaciones, "
-         "pidiéndole que escriba la cuenta paso a paso y acabe con «Resultado:» y el número.",
+         "pidiéndole que escriba el cálculo paso a paso y acabe con «Resultado:» y el número.",
          "Acierta: el número de detrás de «Resultado:» es el producto exacto."])))
     print()
     ej = next((f for f in filas if f["numero"] == f["prod"]), None)
     mal = next((f for f in filas if f["numero"] != f["prod"]), None)
     for f, titulo in [(ej, "Una cuenta escrita paso a paso que acierta"),
-                      (mal, "Una cuenta escrita paso a paso que falla")]:
+                      (mal, "Un cálculo escrito paso a paso que falla")]:
         if f is None:
             print(f"({titulo}: no hay ninguna.)")
             print()

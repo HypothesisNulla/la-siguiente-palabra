@@ -82,7 +82,7 @@ Cada número es cuántos dígitos acierta de cada 100 que nunca había visto. Co
 :::
 
 ::: tabla
-Cuánto se parecen, con la cuenta de los pesos del cuatro
+Cuánto se parecen, con el cálculo de los pesos del cuatro
 
 | los dos que más se parecen | parecido |
 |:--|--:|

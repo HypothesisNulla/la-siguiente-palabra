@@ -213,9 +213,9 @@ def main():
         "Las respuestas del 7.000M que no abren una orden",
         lineas,
         [# Orden 97: «falla las tres» es lo que comprueba el assert; que diga que no hace falta y haga
-         # la cuenta de memoria es lo que se lee en las propias respuestas de arriba.
+         # el cálculo de memoria es lo que se lee en las propias respuestas de arriba.
          f"Las {EN_LETRA[len(sin)]} veces, de {EN_LETRA[len(peq)]}, en que el modelo de 7.000 millones "
-         f"adiestrado no usa la calculadora: dice que no hace falta, hace la cuenta de memoria y "
+         f"adiestrado no usa la calculadora: dice que no hace falta, hace el cálculo de memoria y "
          f"falla {'las ' + EN_LETRA[len(sin)] if bien == 0 else 'no todas'}."])))
     assert bien == 0, "la nota dice que en las que no abre una orden falla todas"
     print()

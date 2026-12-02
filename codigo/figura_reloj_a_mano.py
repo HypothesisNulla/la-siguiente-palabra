@@ -65,7 +65,7 @@ def leer(ruta):
     from formato import leer_tablas
     T = leer_tablas(Path(ruta).read_text(encoding="utf-8"))
     for t in ("Qué dígitos se saltan la regla, segmento a segmento", "Tres pesos puestos a mano",
-              "La cuenta de los diez dígitos"):
+              "El cálculo de los diez dígitos"):
         assert t in T, f"se esperaba la tabla «{t}» en {ruta}"
     rot, filas, _ = T["Qué dígitos se saltan la regla, segmento a segmento"]
     assert rot[0] == "el segmento" and rot[-1] == "cuántos", rot
@@ -77,7 +77,7 @@ def leer(ruta):
     m = re.search(r"el total tiene que pasar de ([\d,]+)", " ".join(notas))
     assert m, f"se esperaba el listón en {ruta}"
     liston = _numero(m.group(1))
-    rot, filas, _ = T["La cuenta de los diez dígitos"]
+    rot, filas, _ = T["El cálculo de los diez dígitos"]
     assert rot[0] == "dígito" and rot[-2:] == ["total", "dice"], rot
     assert [int(f[0]) for f in filas] == list(range(10)), \
         f"se esperaban los diez dígitos en la cuenta de {ruta}; hay {[f[0] for f in filas]}"

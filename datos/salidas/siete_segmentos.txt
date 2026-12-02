@@ -33,7 +33,7 @@ Estos pesos los ha aprendido una máquina con la regla del capítulo 2, empezand
 :::
 
 ::: tabla
-La cuenta de los diez dígitos con ese comité
+El cálculo de los diez dígitos con ese comité
 
 | dígito | total | dice | ¿acierta? |
 |:-:|--:|:-:|:-:|

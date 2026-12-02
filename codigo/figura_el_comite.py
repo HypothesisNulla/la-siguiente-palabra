@@ -93,9 +93,9 @@ def dibujar(paleta, ruta):
 
     # --- 2. la cuenta entera, con un comité que cabe en la cabeza -----------------------------
     x, y, w = L.panel(2, "Cada informe se convierte en puntos", 73.0)
-    L.texto(x, y + 0.4, "Con un comité de cuatro miembros, en vez de sesenta y cuatro, la cuenta",
+    L.texto(x, y + 0.4, "Con un comité de cuatro miembros, en vez de sesenta y cuatro, el cálculo",
             tam=7.2, color=p.suave)
-    L.texto(x, y - 2.8, "entera cabe aquí y la puedes hacer tú:", tam=7.2, color=p.suave)
+    L.texto(x, y - 2.8, "entero cabe aquí y lo puedes hacer tú:", tam=7.2, color=p.suave)
 
     c1, c2, c3 = x + 20.0, x + 48.0, x + w
     yc = y - 9.0

@@ -8,7 +8,7 @@
 SELFTEST: las tres pruebas pasan.
 
 ########## capítulo 3: el comité real, por dentro ##########
-máquina: Darwin arm64. Medido el 2026-11-09.
+máquina: Darwin arm64. Medido el 2026-12-02.
 La pregunta: ¿es un 4? Un solo comité, con los otros
 nueve dígitos enfrente. Es el de «¿Es un cuatro?» del capítulo 2.
 Aprende con 1.257 dibujos (131 cuatros) y acierta 99,4 %
@@ -57,7 +57,7 @@ La última columna, «aporta», es la tinta del punto por su peso.
 :::
 
 ::: tabla
-La cuenta del 4, punto a punto
+El cálculo del 4, punto a punto
 
 | punto | tinta | peso | aporta |
 |:--|--:|--:|--:|

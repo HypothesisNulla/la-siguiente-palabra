@@ -117,13 +117,13 @@ def main():
         filas.append([f"{a} por {b}", miles(leido), miles(prod),
                       "bien" if not falta else f"falta {', '.join(miles(x) for x in falta)}"])
     print("\n".join(tabla_editorial(
-        "Las cuentas escritas paso a paso que fallan (32.000M)",
+        "Los cálculos escritos paso a paso que fallan (32.000M)",
         ["multiplicación", "escribe", "exacto", "sus productos parciales"], filas, "iddi",
         [# Orden 97: notas para el lector. Lo que se lleva «al multiplicar los parciales» (3 de 20) y el
          # criterio de «falta» (el parcial que no aparece en ninguna parte) están en `lleva` y `faltan`.
-         f"Las {EN_LETRA[len(mal)]} de las {EN_LETRA[len(fs)]} cuentas que fallan.",
+         f"Los {EN_LETRA[len(mal)]} de los {EN_LETRA[len(fs)]} cálculos que fallan.",
          "Productos parciales: el primer número por cada cifra del segundo, con sus ceros, como "
-         "en la cuenta de la escuela. «Bien» quiere decir que los cuatro están escritos y son "
+         "en la escuela. «Bien» quiere decir que los cuatro están escritos y son "
          f"correctos: el error llegó al sumarlos. Pasa en {EN_LETRA[al_sumar]} de {EN_LETRA[len(mal)]}.",
          f"En ninguna de las {EN_LETRA[len(fs)]} escribe lo que se lleva de una columna a la "
          "siguiente al sumar."])))

@@ -334,7 +334,7 @@ def main():
     filas.append([f"los otros {len(resto)} puntos", "", "", miles(int(aporta[resto].sum()))])
     filas.append([f"**total del {DIGITO_SI}**", "", "", f"**{miles(int(total[i_si]))}**"])
     T.append(tabla_editorial(
-        f"La cuenta del {DIGITO_SI}, punto a punto", ["punto", "tinta", "peso", "aporta"], filas,
+        f"El cálculo del {DIGITO_SI}, punto a punto", ["punto", "tinta", "peso", "aporta"], filas,
         "iddd",
         [f"Arriba, los {EN_LETRA[PUNTOS_EN_TABLA]} puntos que más suman; debajo, los "
          f"{EN_LETRA[PUNTOS_EN_TABLA]} que más restan; y en una sola fila, lo que suman juntos los "

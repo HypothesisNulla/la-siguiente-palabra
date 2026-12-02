@@ -41,7 +41,7 @@ PESOS = {
 LISTON = 0.5                     # para decir «par», el total tiene que pasar de aquí
 LISTON_DE_LA_MAQUETA = 1         # la maqueta decía «si el total llega a 1»
 
-EN_LETRA = {3: "tres", 4: "cuatro"}   # la nota de «La cuenta de los diez dígitos» lo dice con letra (Orden 50)
+EN_LETRA = {3: "tres", 4: "cuatro"}   # la nota de «El cálculo de los diez dígitos» lo dice con letra (Orden 50)
 
 # ==========================================================
 
@@ -157,7 +157,7 @@ def bloques(X):
              + [signo(total[d]), "par" if dice[d] else "impar"] for d in range(10)]
     bien = int(np.sum(dice == es_par))
     out.append(tabla_editorial(
-        "La cuenta de los diez dígitos",
+        "El cálculo de los diez dígitos",
         ["dígito"] + [f"{s.removeprefix('el de ')} ({signo(PESOS[s]).replace('-', '−')})" for s in cols]
         + ["total", "dice"],
         filas, "c" + "d" * len(cols) + "dc",

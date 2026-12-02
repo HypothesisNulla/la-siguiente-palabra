@@ -37,14 +37,14 @@ Uso (desde codigo/, con HF_HUB_OFFLINE=1 para no descargar nada):
 # ======================= CONSTANTES =======================
 
 # Los mismos dos que midió editar_contexto.py: (nombre en su csv, repositorio, rótulo en las
-# tablas). El de 32.000M va comprimido (capítulo 13): eso cambia el reloj, no las cuentas.
+# tablas). El de 32.000M va comprimido (capítulo 13): eso cambia el reloj, no los cálculos.
 MODELOS = [
     ("7B sin comprimir", "mlx-community/Qwen2.5-7B-Instruct-bf16",  "7.000M"),
     ("32B comprimido",   "mlx-community/Qwen2.5-32B-Instruct-4bit", "32.000M"),
 ]
 LEYENDA_MODELOS = ["7.000M, 32.000M: millones de números de cada modelo. El de",
                    "32.000M va comprimido, con sus números redondeados para que",
-                   "quepa en el portátil: eso cambia el reloj, no las cuentas."]
+                   "quepa en el portátil: eso cambia el reloj, no los cálculos."]
 ROTULO = {csv_: libro for csv_, _, libro in MODELOS}
 MEDIDO = "../datos/salidas/editar_contexto.csv"
 CONDICIONES = ["solo añadir", "cambio al 0 %", "cambio al 25 %", "cambio al 50 %",
@@ -264,13 +264,13 @@ def imprimir(medidas, medido, n_total):
         filas.append(fila)
     out += tabla_editorial(
         "Cada turno, en veces el coste de «solo añadir»",
-        ["condición", "trozos", f"{ra}: cuentas", f"{ra}: reloj", f"{rb}: cuentas", f"{rb}: reloj"],
+        ["condición", "trozos", f"{ra}: cálculos", f"{ra}: reloj", f"{rb}: cálculos", f"{rb}: reloj"],
         filas, "iddddd",
         [# Orden 97: nota para el lector. La mediana del reloj y el csv de donde sale se dicen arriba
          # (esta salida) y en editar_contexto.py; la leyenda de los modelos queda en las otras tablas.
-         "«Trozos» son los que hay que volver a calcular en ese turno; «cuentas» y «reloj», las "
+         "«Trozos» son los que hay que volver a calcular en ese turno; «cálculos» y «reloj», las "
          "multiplicaciones y el tiempo del turno, en veces los de «solo añadir». "
-         f"El de {rb[:-1]} millones va comprimido: eso cambia el reloj, no las cuentas."]) + [""]
+         f"El de {rb[:-1]} millones va comprimido: eso cambia el reloj, no los cálculos."]) + [""]
 
     filas = []
     for nombre in (a, b):

@@ -10,7 +10,7 @@ Las medidas de los dos modelos, leídas de su config.json
 | 7.000M | mlx-community/Qwen2.5-7B-Instruct-bf16 | 28 | 3.584 | 18.944 | 28 | 4 | 152.064 |
 | 32.000M | mlx-community/Qwen2.5-32B-Instruct-4bit | 64 | 5.120 | 27.648 | 40 | 8 | 152.064 |
 
-7.000M, 32.000M: millones de números de cada modelo. El de 32.000M va comprimido, con sus números redondeados para que quepa en el portátil: eso cambia el reloj, no las cuentas.
+7.000M, 32.000M: millones de números de cada modelo. El de 32.000M va comprimido, con sus números redondeados para que quepa en el portátil: eso cambia el reloj, no los cálculos.
 :::
 
 ::: tabla
@@ -33,13 +33,13 @@ Las casillas pesan tanto como todo lo demás a partir de 65.023 trozos en el de 
 
 Casillas: cada trozo comparado con él mismo y con todos los anteriores, y lo que trae de cada uno. Todo lo demás: las tablas que sacan pregunta, etiqueta y contenido, la que junta las miradas y la parte de mezclar.
 
-7.000M, 32.000M: millones de números de cada modelo. El de 32.000M va comprimido, con sus números redondeados para que quepa en el portátil: eso cambia el reloj, no las cuentas.
+7.000M, 32.000M: millones de números de cada modelo. El de 32.000M va comprimido, con sus números redondeados para que quepa en el portátil: eso cambia el reloj, no los cálculos.
 :::
 
 ::: tabla
 Cada turno, en veces el coste de «solo añadir»
 
-| condición | trozos | 7.000M: cuentas | 7.000M: reloj | 32.000M: cuentas | 32.000M: reloj |
+| condición | trozos | 7.000M: cálculos | 7.000M: reloj | 32.000M: cálculos | 32.000M: reloj |
 |:--|--:|--:|--:|--:|--:|
 | solo añadir | 500 | 1,0 | 1,0 | 1,0 | 1,0 |
 | cambio al 0 % | 8.000 | 14,5 | 13,1 | 14,9 | 13,5 |
@@ -49,7 +49,7 @@ Cada turno, en veces el coste de «solo añadir»
 | cambio al 95 % | 875 | 1,7 | 1,7 | 1,7 | 1,6 |
 | todo desde cero | 8.000 | 14,5 | 12,4 | 14,9 | 13,4 |
 
-«Trozos» son los que hay que volver a calcular en ese turno; «cuentas» y «reloj», las multiplicaciones y el tiempo del turno, en veces los de «solo añadir». El de 32.000 millones va comprimido: eso cambia el reloj, no las cuentas.
+«Trozos» son los que hay que volver a calcular en ese turno; «cálculos» y «reloj», las multiplicaciones y el tiempo del turno, en veces los de «solo añadir». El de 32.000 millones va comprimido: eso cambia el reloj, no los cálculos.
 :::
 
 ::: tabla

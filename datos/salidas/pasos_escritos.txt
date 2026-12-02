@@ -2,7 +2,7 @@ máquina: macOS-26.7.1-arm64-arm-64bit; Python 3.12.14
 mlx 0.32.2; mlx-lm 0.31.3
 
 ::: tabla
-Multiplicar escribiendo la cuenta paso a paso (32.000M)
+Multiplicar escribiendo el cálculo paso a paso (32.000M)
 
 | lo que se cuenta | de 20 |
 |:--|--:|
@@ -10,7 +10,7 @@ Multiplicar escribiendo la cuenta paso a paso (32.000M)
 | terminan con «Resultado:» | 20 |
 | se cortan sin terminar | 0 |
 
-El modelo grande, sin calculadora, con las mismas veinte multiplicaciones, pidiéndole que escriba la cuenta paso a paso y acabe con «Resultado:» y el número.
+El modelo grande, sin calculadora, con las mismas veinte multiplicaciones, pidiéndole que escriba el cálculo paso a paso y acabe con «Resultado:» y el número.
 
 Acierta: el número de detrás de «Resultado:» es el producto exacto.
 :::
@@ -44,7 +44,7 @@ Modelo de 32.000M, adiestrado, sin herramienta. Producto exacto: 48456096; leíd
 :::
 
 ::: muestra
-Una cuenta escrita paso a paso que falla
+Un cálculo escrito paso a paso que falla
 
     Pregunta: ¿Cuánto es 6737 por 4820?
     

@@ -1,5 +1,5 @@
 ::: tabla
-Las cuentas escritas paso a paso que fallan (32.000M)
+Los cálculos escritos paso a paso que fallan (32.000M)
 
 | multiplicación | escribe | exacto | sus productos parciales |
 |:--|--:|--:|:--|
@@ -14,9 +14,9 @@ Las cuentas escritas paso a paso que fallan (32.000M)
 | 3226 por 7467 | 23.991.542 | 24.088.542 | bien |
 | 9946 por 7862 | 78.234.452 | 78.195.452 | bien |
 
-Las diez de las veinte cuentas que fallan.
+Los diez de los veinte cálculos que fallan.
 
-Productos parciales: el primer número por cada cifra del segundo, con sus ceros, como en la cuenta de la escuela. «Bien» quiere decir que los cuatro están escritos y son correctos: el error llegó al sumarlos. Pasa en nueve de diez.
+Productos parciales: el primer número por cada cifra del segundo, con sus ceros, como en la escuela. «Bien» quiere decir que los cuatro están escritos y son correctos: el error llegó al sumarlos. Pasa en nueve de diez.
 
 En ninguna de las veinte escribe lo que se lleva de una columna a la siguiente al sumar.
 :::

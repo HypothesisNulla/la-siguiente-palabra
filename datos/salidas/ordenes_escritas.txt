@@ -51,7 +51,7 @@ Una vuelta entera: la orden, lo que hace el programa y la respuesta
     Escribe la máquina:
     48456096
 
-Qwen2.5 32.000M con calculadora: escribe la orden, el programa hace la cuenta y le devuelve el resultado, y la máquina lo copia.
+Qwen2.5 32.000M con calculadora: escribe la orden, el programa hace el cálculo y le devuelve el resultado, y la máquina lo copia.
 :::
 
 ::: tabla
@@ -125,7 +125,7 @@ Qwen2.5 32.000M, sin calculadora. Las comas son las del inglés, que separan los
 
 El mismo modelo de 7.000 millones, antes y después del adiestramiento, con las mismas veinte preguntas y la calculadora descrita delante.
 
-Orden bien escrita: la marca que abre la orden, la cuenta y la marca que la cierra.
+Orden bien escrita: la marca que abre la orden, el cálculo y la marca que la cierra.
 
 Probabilidad media: cuántas papeletas de cada cien le daba la máquina, de media, a la marca que abre una orden como primer trozo de la respuesta.
 :::

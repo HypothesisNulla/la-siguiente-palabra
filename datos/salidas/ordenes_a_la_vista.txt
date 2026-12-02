@@ -62,7 +62,7 @@ Las respuestas del 7.000M que no abren una orden
     el cálculo.
     6220 * 7451 = 46237220
 
-Las tres veces, de veinte, en que el modelo de 7.000 millones adiestrado no usa la calculadora: dice que no hace falta, hace la cuenta de memoria y falla las tres.
+Las tres veces, de veinte, en que el modelo de 7.000 millones adiestrado no usa la calculadora: dice que no hace falta, hace el cálculo de memoria y falla las tres.
 :::
 
 ::: tabla

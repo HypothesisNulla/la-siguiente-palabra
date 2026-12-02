@@ -175,7 +175,7 @@ def bloque_comite(X, w, b):
         filas.append([str(d), f"{total:+.0f}", "par" if total > 0 else "impar",
                       "sí" if (total > 0) == (d % 2 == 0) else "NO"])
     cuenta = tabla_editorial(
-        "La cuenta de los diez dígitos con ese comité",
+        "El cálculo de los diez dígitos con ese comité",
         ["dígito", "total", "dice", "¿acierta?"], filas, "cdcc",
         ["Total: los puntos de los segmentos encendidos, menos el listón."])
     return pesos, cuenta

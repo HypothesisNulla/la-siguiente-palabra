@@ -541,8 +541,8 @@ def main():
         lineas.pop()
         print("\n".join(muestra_editorial(
             "Una vuelta entera: la orden, lo que hace el programa y la respuesta",
-            lineas, [f"Qwen2.5 {nombre.split()[0]} con calculadora: escribe la orden, el programa hace la "
-                     "cuenta y le devuelve el resultado, y la máquina lo copia."])))
+            lineas, [f"Qwen2.5 {nombre.split()[0]} con calculadora: escribe la orden, el programa hace el "
+                     "cálculo y le devuelve el resultado, y la máquina lo copia."])))
         print()
 
     # C: el primer trozo, en la misma pregunta: con restricción con y sin calculadora, y libre
@@ -622,7 +622,7 @@ def main():
          "probabilidad media"], filas, "idd",
         [f"El mismo modelo de {EN_LETRA[7000]} millones, antes y después del adiestramiento, con las "
          f"mismas {EN_LETRA[N_PREGUNTAS]} preguntas y la calculadora descrita delante.",
-         "Orden bien escrita: la marca que abre la orden, la cuenta y la marca que la cierra.",
+         "Orden bien escrita: la marca que abre la orden, el cálculo y la marca que la cierra.",
          "Probabilidad media: cuántas papeletas de cada cien le daba la máquina, de media, a la marca "
          "que abre una orden como primer trozo de la respuesta."])))
     print()

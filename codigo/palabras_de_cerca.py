@@ -333,7 +333,7 @@ def bloque_parecido(m, antes):
         ["pareja", f"{A}: signo", f"{A}: parecido", f"{D}: signo", f"{D}: parecido", f"{D}: puesto"],
         filas, "iddddd",
         [f"«Signo» cuenta en cuántas de las {letra(DIMENSION)} posiciones coinciden de signo las "
-         "dos listas; «parecido» es la cuenta entera, de -1 a 1; y «puesto», el lugar de la "
+         "dos listas; «parecido» es el cálculo entero, de -1 a 1; y «puesto», el lugar de la "
          f"segunda palabra entre las {miles(n - 1)} vecinas de la primera.",
          f"Para comparar: a media "
          f"tabla de las vecinas de «{a0}», en el puesto {miles(medio)}, está «{w_medio}», con un "
@@ -399,7 +399,7 @@ def bloque_resta(m):
         puestos.append((a2, b2, c2, bus, pu))
         filas.append([f"{a2}, menos {b2}, más {c2}", bus, miles(pu)])
     donde = tabla_editorial(
-        "En qué puesto sale la palabra buscada", ["la cuenta", "la buscada", "puesto"], filas, "iid",
+        "En qué puesto sale la palabra buscada", ["el cálculo", "la buscada", "puesto"], filas, "iid",
         ["El puesto se cuenta sin las tres palabras de la pregunta."])
     return [numeros, resultado, parecidas, parecidas_cuerpo, donde], puestos
 
@@ -481,7 +481,7 @@ def bloque_cuenta(m):
              for k in range(NUMEROS_CUENTA)]
     filas.append(["**la suma**", "", "", f"**{coma(sum(prod), 3)}**"])
     productos = tabla_editorial(
-        f"La cuenta del parecido, con los {NUMEROS_CUENTA} primeros números",
+        f"El cálculo del parecido, con los {NUMEROS_CUENTA} primeros números",
         ["posición", a, b, "uno por otro"], filas, "cddd",
         [f"Son los {letra(NUMEROS_CUENTA)} primeros números de «{a}» y de «{b}», después de "
          f"entrenar. Con los {letra(DIMENSION)}, la cuenta es la misma, solo que más larga."])

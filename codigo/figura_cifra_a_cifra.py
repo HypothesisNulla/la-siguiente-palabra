@@ -75,8 +75,8 @@ def por_columna_ocho(bloques):
 def dibujar(bloques, paleta, ruta):
     L = Lienzo("Qué cifras salen bien sin calculadora",
                "Cada fila es una de las cuarenta respuestas del modelo de 32.000M sin\n"
-               "calculadora; cada cuadro, una cifra, alineadas por la derecha como en una\n"
-               "cuenta escrita. Gris: la misma cifra que en el producto exacto.",
+               "calculadora; cada cuadro, una cifra, alineadas por la derecha como en un\n"
+               "cálculo escrito. Gris: la misma cifra que en el producto exacto.",
                paleta, alto=ALTO)
     p, ax = L.p, L.ax
     ancho = COLUMNAS * ANCHO_CASILLA
