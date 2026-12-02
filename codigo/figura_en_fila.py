@@ -2,9 +2,9 @@
 """
 Capítulo 9 — en fila o a la vez, dibujado (L24).
 
-La misma frase corta en las dos máquinas. Arriba, la que lee en orden: la cuenta de cada palabra
+La misma frase corta en las dos máquinas. Arriba, la que lee en orden: el cálculo de cada palabra
 necesita el resumen que dejó la anterior, así que hay que dar un paso detrás de otro, tantos como
-palabras. Abajo, la que mira todo a la vez: la cuenta de cada palabra solo necesita las listas de
+palabras. Abajo, la que mira todo a la vez: el cálculo de cada palabra solo necesita las listas de
 las palabras, que ya están todas, así que todas se hacen en el mismo paso.
 
 Los pasos NO se deciden aquí: se leen del apartado 3 de `datos/salidas/cuadricula_y_fila.txt`.
@@ -80,8 +80,8 @@ def dibujar(orden, a_la_vez, paleta, ruta):
         x0, ytop, _ = L.panel(n, f"{titulo_base}: {NUMEROS.get(cuantos, str(cuantos) + ' tandas')}",
                               ALTO_PANEL)
         fila(L, ytop - 1.6, datos, encadenar)
-    L.pie("Cada recuadro es la cuenta de una palabra; debajo, en qué tanda se puede hacer. En una tanda\n"
-          "van todas las cuentas que se pueden hacer a la vez.")
+    L.pie("Cada recuadro es el cálculo de una palabra; debajo, en qué tanda se puede hacer. En una tanda\n"
+          "van todos los cálculos que se pueden hacer a la vez.")
     L.guardar(ruta)
     return pasos
 
