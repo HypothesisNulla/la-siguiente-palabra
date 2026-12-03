@@ -5,7 +5,7 @@
 SELFTEST: las tres pruebas pasan.
 
 Máquina: arm64, Darwin 25.6.0.
-Medido el 2026-12-02. Semilla: 20260914.
+Medido el 2026-12-03. Semilla: 20260914.
 Biblioteca: 21.313.324 palabras, 68.927 distintas.
 Mismo modelo que palabras_numeros.txt: las vecinas de las ocho palabras coinciden.
 
@@ -273,7 +273,7 @@ Los grupos del mapa
 Solo para la clave de la figura: el aplanado no los conoce.
 :::
 
---- 10. LA CUENTA DEL PARECIDO, HECHA CON TRES NÚMEROS ---
+--- 10. EL CÁLCULO DEL PARECIDO, HECHO CON TRES NÚMEROS ---
 
 ::: tabla
 El cálculo del parecido, con los 3 primeros números

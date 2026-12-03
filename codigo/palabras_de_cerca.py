@@ -26,7 +26,7 @@ enseña, con sus números:
      y cuántas conservan en el papel su vecina más parecida (`figura_mapa_de_palabras.py`).
   (9. Quitado en la segunda vuelta de L24: usaba las listas de `cuantas_veces_sale.py`, que se
      escribieron después de ver la primera tirada. Lo sustituye `banco_segun_el_diccionario.py`.)
- 10. LA CUENTA DEL PARECIDO, hecha a mano con los tres primeros números de dos palabras.
+ 10. EL CÁLCULO DEL PARECIDO, hecho a mano con los tres primeros números de dos palabras.
 
 Comprueba antes de nada que el modelo es el del capítulo: las vecinas de las ocho palabras de
 `palabras_numeros.py` tienen que ser las de su salida, `datos/salidas/palabras_numeros.txt`,
@@ -611,7 +611,7 @@ def main():
                  ("6. LA RESTA, NÚMERO A NÚMERO", bloque_resta(m)[0]),
                  ("7. LOS CAMINOS DEL GÉNERO", bloque_caminos(m, rng)[0]),
                  ("8. EL MAPA: DE CIEN NÚMEROS A DOS", bloque_mapa(m)[0]),
-                 ("10. LA CUENTA DEL PARECIDO, HECHA CON TRES NÚMEROS", bloque_cuenta(m)[0])]
+                 ("10. EL CÁLCULO DEL PARECIDO, HECHO CON TRES NÚMEROS", bloque_cuenta(m)[0])]
     for titulo, bloques in secciones:
         print(f"--- {titulo} ---\n")
         imprimir(*bloques)
