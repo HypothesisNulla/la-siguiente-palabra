@@ -43,6 +43,8 @@ la máquina virtual Linux de la aplicación de escritorio, que no alcanza la GPU
 
     git clone https://github.com/HypothesisNulla/la-siguiente-palabra
     cd la-siguiente-palabra/codigo
+    python3 -m venv ../.venv
+    source ../.venv/bin/activate
     python3 -m pip install -r ../requirements.txt
     bash medir_en_mac.sh
 
