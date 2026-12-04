@@ -1,0 +1,40 @@
+=== SELFTEST de horizonte_metr_nov.py ===
+[1] test nulo         con las fechas barajadas (1.000 veces): pendiente media -0,01 duplicaciones al año, la de verdad +3,32; barajadas tan rápidas como la de verdad: 0: OK
+[2] señal implantada  máquinas inventadas que se duplican cada 100 días: 100,000000 días; con ruido del 10 %: 101,4 días: OK
+[3] invariante        15 horizontes leídos, iguales a los del fichero por otra vía: sí; mis duplicaciones 3,61275 y 1,65467 meses frente a las de METR 3,61275 y 1,65467 (tope 0,001), R² 0,985704 y 0,928910 frente a 0,985704 y 0,928911: sí; intervalos del 80 % dentro de los del 95 %: sí; cifras del texto de METR (3,61 y 1,65 con sus intervalos): sí: OK
+SELFTEST OK (3 pruebas)
+HORIZONTE TEMPORAL DE METR, 20 NOV 2026 (TH1.1 y TH2)
+
+Máquina, fecha, horizonte del 50 % (intervalo del 80 %
+entre paréntesis), frontera. Datos de METR, Figura 10: 15 máquinas.
+  2024-05-13  GPT-4o                            7,1 min  (4,6 min a 10,7 min)  frontera
+  2024-12-05  o1                               35,3 min  (21,1 min a 53,9 min)  frontera
+  2025-08-07  GPT-5                               3,0 h  (2,0 h a 4,4 h)  frontera
+  2025-11-24  Claude Opus 4.5                     4,6 h  (3,0 h a 6,9 h)  frontera
+  2026-02-05  Claude Opus 4.6                     6,4 h  (4,1 h a 9,7 h)  frontera
+  2026-03-05  GPT-5.4                             5,9 h  (4,1 h a 8,4 h)  no frontera
+  2026-04-16  Claude Opus 4.7                     8,4 h  (5,5 h a 12,5 h)  frontera
+  2026-04-23  GPT-5.5                            11,1 h  (7,7 h a 15,6 h)  frontera
+  2026-05-28  Claude Opus 4.8                    11,8 h  (7,8 h a 17,1 h)  frontera
+  2026-06-09  Claude Fable 5                     15,6 h  (11,0 h a 23,2 h)  frontera
+  2026-07-09  GPT-5.6 Sol                        11,9 h  (8,1 h a 16,9 h)  no frontera
+  2026-07-24  Claude Opus 5                      19,9 h  (11,6 h a 39,8 h)  frontera
+  2026-09-01  Claude Fable 5.1                   30,2 h  (14,5 h a 87,1 h)  frontera
+  2026-09-03  GPT-6 Astra                        40,3 h  (16,7 h a 188,7 h)  frontera
+  2026-09-22  Claude Opus 5.5                    39,0 h  (15,5 h a 173,8 h)  no frontera
+
+Tendencia que METR presenta como principal (TH1.1 + TH2, 12 máquinas de la frontera, del 2024-05-13 al 2026-09-03):
+  METR: se duplica cada 3,61275 meses (IC 95 %: 2,08267 a 4,93514), R² 0,985704; de 8,090 min a 1643,2 min.
+  Mi ajuste recto: 3,61275 meses (109,963 días), R² 0,985704.
+  Diferencia: 0,000003 meses (tope 0,001).
+
+Subconjunto verificable de TH2 (Figura 11; 7 máquinas de la frontera, del 2026-02-05 al 2026-09-03):
+  METR: se duplica cada 1,65467 meses (IC 95 %: 0,79043 a 3,98862), R² 0,928911.
+  Mi ajuste recto: 1,65467 meses, R² 0,928910. Diferencia: 0,000004 meses.
+
+El primero y el último punto de la Figura 10:
+  2024-05-13  GPT-4o: 7,1 min (minutos: 7,11); intervalo del 80 %: 4,6 min a 10,7 min; del 95 %: 3,8 min a 13,5 min
+  2026-09-22  Claude Opus 5.5: 39,0 h (minutos: 2337,38); intervalo del 80 %: 15,5 h a 173,8 h; del 95 %: 11,9 h a 1252,9 h
+
+Máquina de cálculo: macOS-26.7.3-arm64-arm-64bit
+python 3.12.14 · numpy 2.5.3 · sin GPU (no hay tiempos)

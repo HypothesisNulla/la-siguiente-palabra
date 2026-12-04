@@ -97,7 +97,7 @@ def es_referencia_del_catalogo(linea, inicio):
 # «Claude Opus 4.5», «Gemini 3.1 Pro». El «3.5» es parte del nombre con que se conoce el modelo (el libro escribe «GPT-4.5»
 # y «GPT-3.5-Turbo» así); castellanizarlo daría «Claude 3,5», que no existe. Estrecha: hace falta la palabra del modelo
 # (Claude, Gemini, Opus, Sonnet, Haiku, GPT) pegada delante del número; un «3.5» suelto se sigue marcando.
-NOMBRE_DE_MODELO = re.compile(r'\b(?:Claude|Gemini|Opus|Sonnet|Haiku|GPT)\s+$')
+NOMBRE_DE_MODELO = re.compile(r'\b(?:Claude|Gemini|Opus|Sonnet|Haiku|GPT|Fable)\s+$')   # «Fable» añadido en la Orden 296 («Claude Fable 5.1», de METR)
 
 
 def es_nombre_de_modelo(linea, inicio):
