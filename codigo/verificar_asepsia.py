@@ -18,8 +18,8 @@ Las citas en bloque, la salida de programas y las filas de tabla se saltan: ahí
 cualquier cosa porque lo escribió una máquina o una fuente.
 
 Uso:
-    python verificar_asepsia.py ../../libro-ia-libro
-    python verificar_asepsia.py ../../libro-ia-libro --selftest
+    python verificar_asepsia.py ../../la-siguiente-palabra-libro
+    python verificar_asepsia.py ../../la-siguiente-palabra-libro --selftest
 """
 
 # ======================= CONSTANTES =======================

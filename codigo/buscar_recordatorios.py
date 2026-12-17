@@ -18,8 +18,8 @@ No cuentan los títulos (#), las filas de tabla (|), los bloques de tabla (::: t
 los bloques de código ni las líneas de figura (![…]). Sin azar: misma entrada, misma salida.
 
 Uso:
-    python buscar_recordatorios.py ../../libro-ia-libro
-    python buscar_recordatorios.py ../../libro-ia-libro --selftest
+    python buscar_recordatorios.py ../../la-siguiente-palabra-libro
+    python buscar_recordatorios.py ../../la-siguiente-palabra-libro --selftest
 """
 
 # ======================= CONSTANTES =======================
@@ -264,7 +264,7 @@ def selftest(raiz):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    p.add_argument("raiz", help="carpeta libro-ia-libro")
+    p.add_argument("raiz", help="carpeta la-siguiente-palabra-libro")
     p.add_argument("--borradores", action="store_true",
                    help="leer los capítulos de notas/borradores/en-curso/ cuando los haya")
     p.add_argument("--selftest", action="store_true")

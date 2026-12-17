@@ -12,8 +12,8 @@ y la salida de programas se saltan a propósito: ahí puede aparecer «usted» p
 escribió una máquina o una fuente, y cambiarlo sería falsificarlo.
 
 Uso:
-    python verificar_trato.py ../../libro-ia-libro
-    python verificar_trato.py ../../libro-ia-libro --selftest
+    python verificar_trato.py ../../la-siguiente-palabra-libro
+    python verificar_trato.py ../../la-siguiente-palabra-libro --selftest
 """
 
 # ======================= CONSTANTES =======================

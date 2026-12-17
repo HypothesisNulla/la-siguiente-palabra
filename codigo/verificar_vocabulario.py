@@ -25,8 +25,8 @@ Como todo este verificador, se pasa sobre el libro entero con los borradores enc
 que aún no existen suspenden.
 
 Uso:
-    python verificar_vocabulario.py ../../libro-ia-libro
-    python verificar_vocabulario.py ../../libro-ia-libro --selftest
+    python verificar_vocabulario.py ../../la-siguiente-palabra-libro
+    python verificar_vocabulario.py ../../la-siguiente-palabra-libro --selftest
 """
 
 # ======================= CONSTANTES =======================

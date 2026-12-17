@@ -15,7 +15,7 @@ texto) y por eso vive en el repositorio privado; aquí solo está el programa.
 Para añadir una negrita: se decide con Carlos, se escribe en el manuscrito y se añade a la lista en el mismo commit.
 
 Uso:
-    python verificar_negritas.py ../../libro-ia-libro
+    python verificar_negritas.py ../../la-siguiente-palabra-libro
     python verificar_negritas.py --selftest
 """
 

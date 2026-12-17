@@ -13,7 +13,7 @@ Uso:
     python verificar_numeros_prosa.py RAIZ SALIDAS --recuento      cuántos sin salida en cada capítulo (no suspende)
     python verificar_numeros_prosa.py --selftest
 
-RAIZ es `libro-ia-libro/`; SALIDAS, `libro-ia-publico/datos/salidas/`. La prosa se saca con
+RAIZ es `la-siguiente-palabra-libro/`; SALIDAS, `la-siguiente-palabra-publico/datos/salidas/`. La prosa se saca con
 `RAIZ/herramientas/texto_libro.py` (párrafos, listas y destacados; no tablas, muestras, citas en bloque ni pies de
 figura; no bibliografías). Se leen tres ficheros de `RAIZ/notas/reforma-nov/`:
 
@@ -909,10 +909,10 @@ def _libro_de_mentira(d, capitulo, salida, extra=None):
     (raiz / "herramientas").mkdir()
     origen = Path(d).parent
     real = None
-    for cand in (AQUI.parent.parent / "libro-ia-libro" / "herramientas" / "texto_libro.py",):
+    for cand in (AQUI.parent.parent / "la-siguiente-palabra-libro" / "herramientas" / "texto_libro.py",):
         if cand.exists():
             real = cand
-    assert real, "Se esperaba encontrar libro-ia-libro/herramientas/texto_libro.py junto al repositorio público"
+    assert real, "Se esperaba encontrar la-siguiente-palabra-libro/herramientas/texto_libro.py junto al repositorio público"
     (raiz / "herramientas" / "texto_libro.py").write_text(real.read_text(encoding="utf-8"), encoding="utf-8")
     sal = Path(d) / "salidas"
     sal.mkdir()
@@ -1299,8 +1299,8 @@ def _selftest():
 
 def main():
     ap = argparse.ArgumentParser(description="Que cada número de la prosa salga de una salida guardada.")
-    ap.add_argument("raiz", nargs="?", help="libro-ia-libro/")
-    ap.add_argument("salidas", nargs="?", help="libro-ia-publico/datos/salidas/")
+    ap.add_argument("raiz", nargs="?", help="la-siguiente-palabra-libro/")
+    ap.add_argument("salidas", nargs="?", help="la-siguiente-palabra-publico/datos/salidas/")
     ap.add_argument("--capitulos", help="capítulos a verificar, separados por comas (por defecto, los reformados)")
     ap.add_argument("--recuento", action="store_true", help="contar los sin salida de todos los capítulos, sin suspender")
     ap.add_argument("--selftest", action="store_true")

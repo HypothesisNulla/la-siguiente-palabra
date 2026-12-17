@@ -37,7 +37,7 @@ Uso:
 
 # ======================= CONSTANTES =======================
 
-LIBRO = "../../libro-ia-libro"
+LIBRO = "../../la-siguiente-palabra-libro"
 ORDEN = "manuscript/Book.txt"
 MANUSCRITO = "manuscript"
 BORRADORES = "notas/borradores/en-curso"

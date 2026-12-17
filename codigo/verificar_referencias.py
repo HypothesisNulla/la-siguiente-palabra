@@ -14,8 +14,8 @@ Comprueba tres cosas:
   3. Ningún capítulo se cita a sí mismo, que casi siempre es un renumerado a medias.
 
 Uso:
-    python verificar_referencias.py ../../libro-ia-libro
-    python verificar_referencias.py ../../libro-ia-libro --selftest
+    python verificar_referencias.py ../../la-siguiente-palabra-libro
+    python verificar_referencias.py ../../la-siguiente-palabra-libro --selftest
 """
 
 # ======================= CONSTANTES =======================

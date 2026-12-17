@@ -56,8 +56,8 @@ mientras no se rehagan, en `notas/control/FIGURAS-CON-DECIMALES.md` (una línea 
 no lleva decimales sale como fallo, para que se quite de la lista.
 
 Uso:
-    python verificar_figuras.py ../../libro-ia-libro ../../PDF/La-siguiente-palabra.pdf
-    python verificar_figuras.py ../../libro-ia-libro ../../PDF/La-siguiente-palabra.pdf --selftest
+    python verificar_figuras.py ../../la-siguiente-palabra-libro ../../PDF/La-siguiente-palabra.pdf
+    python verificar_figuras.py ../../la-siguiente-palabra-libro ../../PDF/La-siguiente-palabra.pdf --selftest
 """
 
 # ======================= CONSTANTES =======================

@@ -114,7 +114,7 @@ OPENAI_CRUDO_ES = ["Explica la teoría de la gravedad a un niño de seis años."
 # imperativo o acaba en «?».
 VERBOS_DE_PETICION_EN = ("explain", "describe", "write", "tell", "give", "list", "translate", "summarize",
                          "summarise", "what", "how", "why", "show", "make", "create", "name", "define")
-FUENTE_OPENAI = ("../../libro-ia-libro/notas/fuentes/openai-2022-instruction-following-wayback.html")  # si está al lado
+FUENTE_OPENAI = ("../../la-siguiente-palabra-libro/notas/fuentes/openai-2022-instruction-following-wayback.html")  # si está al lado
 
 # ==========================================================
 

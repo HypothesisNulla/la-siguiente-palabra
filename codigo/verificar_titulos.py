@@ -16,8 +16,8 @@ títulos del libro, las líneas de bloques de código (``` o cuatro espacios), d
 bloque (`>`) ni las de los bloques `::: tabla` y `::: muestra`.
 
 Uso:
-    python verificar_titulos.py ../../libro-ia-libro
-    python verificar_titulos.py ../../libro-ia-libro --selftest
+    python verificar_titulos.py ../../la-siguiente-palabra-libro
+    python verificar_titulos.py ../../la-siguiente-palabra-libro --selftest
 """
 
 # ======================= CONSTANTES =======================

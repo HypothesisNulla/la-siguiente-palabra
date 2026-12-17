@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Comprueba la regla 2: cada capítulo tiene su nota de trabajo, y la nota no está vacía.
 
-    verificar_notas.py ../../libro-ia-libro
+    verificar_notas.py ../../la-siguiente-palabra-libro
     verificar_notas.py --selftest
 
 La regla 2 dice que las cuentas y las comprobaciones de un capítulo se hacen ANTES de escribirlo,

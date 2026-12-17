@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Comprueba que el catálogo de fallos de AUDITORIA.md está al día.
 
-    verificar_catalogo.py ../../libro-ia-libro
+    verificar_catalogo.py ../../la-siguiente-palabra-libro
     verificar_catalogo.py --selftest
 
 Cada auditor encuentra fallos nuevos y los escribe en SU informe. El catálogo del apartado 4 de
